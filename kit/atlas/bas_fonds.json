@@ -1,0 +1,493 @@
+{
+ "frames": {
+  "bf_travee_porte": {
+   "frame": {
+    "x": 326,
+    "y": 136,
+    "w": 128,
+    "h": 128
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 128
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 128
+   },
+   "pivot": {
+    "x": 0,
+    "y": 1
+   },
+   "anchor": {
+    "x": 0,
+    "y": 1
+   }
+  },
+  "bf_travee_fenetre": {
+   "frame": {
+    "x": 298,
+    "y": 314,
+    "w": 128,
+    "h": 128
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 128
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 128
+   },
+   "pivot": {
+    "x": 0,
+    "y": 1
+   },
+   "anchor": {
+    "x": 0,
+    "y": 1
+   }
+  },
+  "bf_travee_condamnee": {
+   "frame": {
+    "x": 164,
+    "y": 314,
+    "w": 128,
+    "h": 128
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 128
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 128
+   },
+   "pivot": {
+    "x": 0,
+    "y": 1
+   },
+   "anchor": {
+    "x": 0,
+    "y": 1
+   }
+  },
+  "bf_travee_tole": {
+   "frame": {
+    "x": 432,
+    "y": 270,
+    "w": 128,
+    "h": 128
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 128
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 128
+   },
+   "pivot": {
+    "x": 0,
+    "y": 1
+   },
+   "anchor": {
+    "x": 0,
+    "y": 1
+   }
+  },
+  "bf_travee_ruine": {
+   "frame": {
+    "x": 354,
+    "y": 2,
+    "w": 128,
+    "h": 128
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 128
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 128
+   },
+   "pivot": {
+    "x": 0,
+    "y": 1
+   },
+   "anchor": {
+    "x": 0,
+    "y": 1
+   }
+  },
+  "bf_travee_linge": {
+   "frame": {
+    "x": 220,
+    "y": 2,
+    "w": 128,
+    "h": 128
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 128
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 128
+   },
+   "pivot": {
+    "x": 0,
+    "y": 1
+   },
+   "anchor": {
+    "x": 0,
+    "y": 1
+   }
+  },
+  "bf_pilier_poteau": {
+   "frame": {
+    "x": 460,
+    "y": 136,
+    "w": 38,
+    "h": 128
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 38,
+    "h": 128
+   },
+   "sourceSize": {
+    "w": 38,
+    "h": 128
+   },
+   "pivot": {
+    "x": 0,
+    "y": 1
+   },
+   "anchor": {
+    "x": 0,
+    "y": 1
+   }
+  },
+  "bf_pilier_tuyau": {
+   "frame": {
+    "x": 488,
+    "y": 2,
+    "w": 38,
+    "h": 128
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 38,
+    "h": 128
+   },
+   "sourceSize": {
+    "w": 38,
+    "h": 128
+   },
+   "pivot": {
+    "x": 0,
+    "y": 1
+   },
+   "anchor": {
+    "x": 0,
+    "y": 1
+   }
+  },
+  "bf_socle_travee": {
+   "frame": {
+    "x": 432,
+    "y": 404,
+    "w": 128,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 128,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 96
+   },
+   "pivot": {
+    "x": 0,
+    "y": 1
+   },
+   "anchor": {
+    "x": 0,
+    "y": 1
+   }
+  },
+  "bf_socle_pilier": {
+   "frame": {
+    "x": 532,
+    "y": 2,
+    "w": 52,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 52,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 52,
+    "h": 96
+   },
+   "pivot": {
+    "x": 0.192308,
+    "y": 1
+   },
+   "anchor": {
+    "x": 0.192308,
+    "y": 1
+   }
+  },
+  "bf_toit_tole_a": {
+   "frame": {
+    "x": 2,
+    "y": 314,
+    "w": 156,
+    "h": 98
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 156,
+    "h": 98
+   },
+   "sourceSize": {
+    "w": 156,
+    "h": 98
+   },
+   "pivot": {
+    "x": 0.089744,
+    "y": 0.959184
+   },
+   "anchor": {
+    "x": 0.089744,
+    "y": 0.959184
+   }
+  },
+  "bf_toit_tole_b": {
+   "frame": {
+    "x": 164,
+    "y": 210,
+    "w": 156,
+    "h": 98
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 156,
+    "h": 98
+   },
+   "sourceSize": {
+    "w": 156,
+    "h": 98
+   },
+   "pivot": {
+    "x": 0.089744,
+    "y": 0.959184
+   },
+   "anchor": {
+    "x": 0.089744,
+    "y": 0.959184
+   }
+  },
+  "bf_toit_poele": {
+   "frame": {
+    "x": 2,
+    "y": 210,
+    "w": 156,
+    "h": 98
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 156,
+    "h": 98
+   },
+   "sourceSize": {
+    "w": 156,
+    "h": 98
+   },
+   "pivot": {
+    "x": 0.089744,
+    "y": 0.959184
+   },
+   "anchor": {
+    "x": 0.089744,
+    "y": 0.959184
+   }
+  },
+  "bf_toit_pilier": {
+   "frame": {
+    "x": 504,
+    "y": 136,
+    "w": 52,
+    "h": 98
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 52,
+    "h": 98
+   },
+   "sourceSize": {
+    "w": 52,
+    "h": 98
+   },
+   "pivot": {
+    "x": 0.076923,
+    "y": 1
+   },
+   "anchor": {
+    "x": 0.076923,
+    "y": 1
+   }
+  },
+  "bf_sommet_vigie": {
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 212,
+    "h": 202
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 212,
+    "h": 202
+   },
+   "sourceSize": {
+    "w": 212,
+    "h": 202
+   },
+   "pivot": {
+    "x": 0.04717,
+    "y": 0.980198
+   },
+   "anchor": {
+    "x": 0.04717,
+    "y": 0.980198
+   }
+  },
+  "bf_lanterne": {
+   "frame": {
+    "x": 76,
+    "y": 448,
+    "w": 48,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 48,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 48,
+    "h": 56
+   },
+   "pivot": {
+    "x": 0,
+    "y": 0.857143
+   },
+   "anchor": {
+    "x": 0,
+    "y": 0.857143
+   }
+  },
+  "bf_enseigne": {
+   "frame": {
+    "x": 2,
+    "y": 418,
+    "w": 68,
+    "h": 70
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 68,
+    "h": 70
+   },
+   "sourceSize": {
+    "w": 68,
+    "h": 70
+   },
+   "pivot": {
+    "x": 0,
+    "y": 0.914286
+   },
+   "anchor": {
+    "x": 0,
+    "y": 0.914286
+   }
+  }
+ },
+ "meta": {
+  "app": "Sainte-Échelle — atelier",
+  "version": "1.0",
+  "image": "bas_fonds.png",
+  "emissive": "bas_fonds_emissive.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1024,
+   "h": 512
+  },
+  "scale": "1",
+  "note": "pivot/anchor = coin bas-gauche de l’emprise, normalisé (0,0 = haut-gauche de l’image). La texture _emissive partage exactement ces cadres."
+ }
+}

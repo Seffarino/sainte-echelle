@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sainte-Échelle · La Cité</title>
+<meta name="description" content="Un niveau de jeu 2D en coupe : une cité gothique verticale, les pauvres en bas, les riches en haut. Carte Tiled, scène JSON, calques PNG et données de jeu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@600&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --fond:#0e0c12; --fond2:#17141d; --trait:#2c2733; --texte:#e9e2d6; --doux:#b3a9bd; --or:#e2c57f; --pourpre:#a5283c;
+  --goth:"Grenze Gotisch", Georgia, serif; --sans:"Alegreya Sans", system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{background:var(--fond);color:var(--texte);font:18px/1.55 var(--sans)}
+body{margin:0}
+a{color:var(--or)}
+a:hover{color:#f3dca2}
+.page{max-width:1180px;margin:0 auto;padding:0 28px}
+header.hero{padding:64px 0 28px}
+.surtitre{color:var(--doux);letter-spacing:.14em;text-transform:uppercase;font-size:14px;font-weight:700}
+h1{font:600 clamp(48px,8vw,96px)/1 var(--goth);margin:10px 0 14px;color:#f4ecdd}
+h1 span{color:var(--or)}
+.chapo{max-width:760px;font-size:21px;color:#d8cfde;margin:0}
+.video{margin:34px 0 10px;border:1px solid var(--trait);border-radius:10px;overflow:hidden;background:#000;aspect-ratio:16/9}
+.video video{width:100%;height:100%;display:block}
+.legende{color:var(--doux);font-size:15px;margin:0 0 8px}
+section{padding:46px 0;border-top:1px solid var(--trait)}
+h2{font:600 44px/1.1 var(--goth);margin:0 0 8px;color:#f1e7d6}
+.intro{color:var(--doux);max-width:760px;margin:0 0 24px}
+.bascule{display:inline-flex;border:1px solid var(--trait);border-radius:999px;padding:3px;margin-bottom:14px}
+.bascule button{all:unset;cursor:pointer;padding:6px 16px;border-radius:999px;color:var(--doux);font-weight:500}
+.bascule button[aria-pressed="true"]{background:var(--or);color:#1a1410}
+.bascule button:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+.apercu{border:1px solid var(--trait);border-radius:10px;overflow:auto;background:#000}
+.apercu img{display:block;width:100%;height:auto}
+.chiffres{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--trait);border:1px solid var(--trait);border-radius:10px;overflow:hidden;margin:26px 0 0}
+.chiffres div{background:var(--fond2);padding:16px 18px}
+.chiffres b{display:block;font:600 36px/1.1 var(--goth);color:var(--or)}
+.chiffres span{color:var(--doux);font-size:15px}
+.fichiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}
+.fiche{background:var(--fond2);border:1px solid var(--trait);border-radius:10px;padding:18px 20px}
+.fiche h3{margin:0 0 4px;font:700 17px/1.3 var(--sans);color:#f1e7d6}
+.fiche code{font:500 15px/1.4 ui-monospace,Consolas,monospace;color:var(--or)}
+.fiche p{margin:6px 0 0;color:var(--doux);font-size:16px}
+.strates{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.strate{border-left:3px solid var(--c);padding:4px 0 4px 16px}
+.strate h3{font:600 28px/1.1 var(--goth);margin:0 0 4px}
+.strate p{margin:0;color:var(--doux);font-size:16px}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--trait);vertical-align:top}
+th{color:var(--doux);font-weight:500}
+td code{font:500 14px ui-monospace,Consolas,monospace;color:var(--or)}
+footer{padding:36px 0 60px;color:var(--doux);font-size:15px;border-top:1px solid var(--trait)}
+@media (max-width:760px){.strates{grid-template-columns:1fr}html{font-size:17px}h2{font-size:36px}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="hero">
+  <div class="surtitre">Kit Sainte-Échelle · niveau de démonstration</div>
+  <h1>Sainte-Échelle · <span>La Cité</span></h1>
+  <p class="chapo">Une cité gothique verticale en coupe, vue de côté : les pauvres dans la boue, le Bourg sur la première dalle, les nantis et leur cathédrale tout en haut. Un niveau prêt pour le jeu, entièrement assemblé avec les 80 pièces du kit.</p>
+  <div class="video">
+    <video controls preload="metadata" poster="cite/apercu_nuit_demi.webp" playsinline>
+      <source src="video/sainte_echelle_la_cite.mp4" type="video/mp4">
+    </video>
+  </div>
+  <p class="legende">75 s · 1920 × 1080 · le personnage suit le chemin décrit dans <code>jeu.json</code>, de la boue au portail de la cathédrale.</p>
+</header>
+
+<section aria-labelledby="t-cite">
+  <h2 id="t-cite">La cité</h2>
+  <p class="intro">5 120 × 3 136 px, trois strates posées sur des dalles et des piliers géants. On ne monte qu’en passant par une herse, puis par l’un des deux ascenseurs des nantis.</p>
+  <div class="bascule" role="group" aria-label="Éclairage">
+    <button type="button" aria-pressed="true" data-src="cite/apercu_jour_demi.webp">Jour</button>
+    <button type="button" aria-pressed="false" data-src="cite/apercu_nuit_demi.webp">Nuit</button>
+  </div>
+  <div class="apercu"><img id="apercu" src="cite/apercu_jour_demi.webp" width="2560" height="1568" alt="La Cité en coupe : Bas-Fonds en bas, Bourg au milieu, Hauteurs et cathédrale en haut"></div>
+  <div class="chiffres">
+    <div><b>942</b><span>pièces posées</span></div>
+    <div><b>33</b><span>bâtiments</span></div>
+    <div><b>76</b><span>pièces du kit utilisées</span></div>
+    <div><b>200</b><span>sources de lumière</span></div>
+    <div><b>31</b><span>portes et échoppes</span></div>
+    <div><b>2 + 2</b><span>escaliers et ascenseurs</span></div>
+  </div>
+</section>
+
+<section aria-labelledby="t-strates">
+  <h2 id="t-strates">Trois strates, trois classes</h2>
+  <p class="intro">Même grille (u = 32 px), mêmes règles d’assemblage ; seuls les matériaux, la lumière et la hauteur des étages changent.</p>
+  <div class="strates">
+    <div class="strate" style="--c:#8a6a45"><h3>Les Bas-Fonds</h3><p>Sol en y = 2 944. Bois, tôle, linge, masures sur pilotis ; étages de 4 u ; passerelles de planches.</p></div>
+    <div class="strate" style="--c:#c8a46a"><h3>Le Bourg</h3><p>Dalle en y = 2 112. Colombages, enseignes, forges ; étages de 5 u ; deux herses gardent les escaliers.</p></div>
+    <div class="strate" style="--c:#e8e0cf"><h3>Les Hauteurs</h3><p>Dalle en y = 1 280. Pierre claire, vitraux, flèches ; étages de 8 u ; la cathédrale à rosace au centre.</p></div>
+  </div>
+</section>
+
+<section aria-labelledby="t-fichiers">
+  <h2 id="t-fichiers">Prête pour le jeu</h2>
+  <p class="intro">Tout est en px @1x, origine en haut à gauche, y vers le bas. Doublez les cotes pour les textures @2x du kit.</p>
+  <div class="fichiers">
+    <div class="fiche"><h3>Carte Tiled</h3><a href="cite/cite.tmj"><code>cite/cite.tmj</code></a><p>Un calque d’objets par couche, les 942 pièces en objets-tuiles qui pointent vers <code>kit/png</code>, plus les calques collisions, ascenseurs, herses, portes, lumières, zones et repères.</p></div>
+    <div class="fiche"><h3>Scène JSON</h3><a href="cite/cite.json"><code>cite/cite.json</code></a><p>Les placements dans l’ordre de dessin, au format du kit : pièce, strate, couche, z, pivot (coin bas-gauche de l’emprise), retournement.</p></div>
+    <div class="fiche"><h3>Données de jeu</h3><a href="cite/jeu.json"><code>cite/jeu.json</code></a><p>Solides, 12 volées d’escalier (pentes), passerelles, 2 ascenseurs avec leurs arrêts, 2 herses, 31 portes rattachées à leur bâtiment, 200 lumières (couleur, rayon, intensité), zones, départ et arrivée.</p></div>
+    <div class="fiche"><h3>Calques PNG</h3><code>cite/calques/</code><p><a href="cite/calques/fond_jour.png">fond_jour</a> et <a href="cite/calques/fond_nuit.png">fond_nuit</a> pour la parallaxe, <a href="cite/calques/cite_couleur.png">cite_couleur</a> (toutes les pièces, sans éclairage) et <a href="cite/calques/cite_emissive.png">cite_emissive</a> à composer en additif.</p></div>
+    <div class="fiche"><h3>Le kit</h3><a href="kit/manifeste.json"><code>kit/manifeste.json</code></a><p>Les 80 pièces en SVG et PNG @1x et @2x, leurs cartes émissives et 8 atlas TexturePacker (JSON Hash, pivots inclus).</p></div>
+    <div class="fiche"><h3>Vidéo</h3><a href="video/sainte_echelle_la_cite.mp4"><code>video/sainte_echelle_la_cite.mp4</code></a><p>Le chemin de jeu, la décomposition en calques et en données, puis la cité de nuit.</p></div>
+  </div>
+</section>
+
+<section aria-labelledby="t-moteurs">
+  <h2 id="t-moteurs">Dans un moteur</h2>
+  <table>
+    <thead><tr><th>Moteur</th><th>Le plus simple</th></tr></thead>
+    <tbody>
+      <tr><td>Tiled</td><td>Ouvrir <code>cite/cite.tmj</code> tel quel : les images se chargent depuis <code>kit/png</code>.</td></tr>
+      <tr><td>Godot 4</td><td>Importer <code>cite.tmj</code> avec un importeur Tiled, ou instancier des <code>Sprite2D</code> depuis <code>cite.json</code> et les atlas ; <code>cite_emissive.png</code> en matériau additif.</td></tr>
+      <tr><td>Unity</td><td>SuperTiled2Unity pour <code>cite.tmj</code>, ou les atlas du kit découpés avec leurs pivots.</td></tr>
+      <tr><td>Phaser, PixiJS</td><td>Les atlas <code>kit/atlas/*.json</code> (JSON Hash) et <code>cite.json</code> : une boucle de création de sprites.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<footer>Sainte-Échelle · la Cité est générée par les outils du dépôt (<code>outils/</code>) à partir de la graine « parvis ».</footer>
+</div>
+<script>
+const img = document.getElementById('apercu');
+document.querySelectorAll('.bascule button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.bascule button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+  img.src = b.dataset.src;
+}));
+</script>
+</body>
+</html>

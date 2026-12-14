@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Atelier — Sainte-Échelle</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #17161b; color: #d9d4cc; font: 13px/1.4 system-ui, sans-serif; }
+  header { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+           padding: 8px 14px; background: #0f0e12; border-bottom: 1px solid #2c2a33; }
+  header strong { letter-spacing: .04em; margin-right: 6px; }
+  select, button { font: inherit; color: inherit; background: #26242c; border: 1px solid #3a3742; border-radius: 4px; padding: 3px 8px; }
+  button:hover { background: #33303a; }
+  #etat { color: #b8a77e; margin-left: auto; }
+  main.pieces { display: flex; flex-wrap: wrap; gap: 18px; padding: 18px; align-items: flex-end; }
+  figure { margin: 0; }
+  .cadre { position: relative; padding: 0; line-height: 0;
+           background: repeating-conic-gradient(#2a2930 0 25%, #222128 0 50%) 0 0 / 16px 16px; }
+  body.emi .cadre { background: #050505; }
+  .emprise { position: absolute; pointer-events: none; outline: 1px dashed rgba(255, 196, 64, .75);
+             background-image: linear-gradient(rgba(255,196,64,.18) 1px, transparent 1px), linear-gradient(90deg, rgba(255,196,64,.18) 1px, transparent 1px); }
+  figcaption { font-size: 11px; color: #a9a39a; margin-top: 5px; max-width: 280px; }
+  figcaption b { color: #e8dcc0; font-weight: 600; }
+  main.scene { display: flex; gap: 12px; padding: 12px; align-items: flex-start; }
+  main.scene figure { flex: 1 1 0; min-width: 0; }
+  main.scene canvas { display: block; width: 100%; height: auto; }
+  #journal { white-space: pre-wrap; font: 11px/1.35 ui-monospace, monospace; color: #9fb39a; padding: 10px 14px; }
+</style>
+</head>
+<body>
+<header>
+  <strong>Sainte-Échelle · atelier</strong>
+  <select id="strate"></select>
+  <label>Zoom <select id="zoom"><option>1</option><option selected>2</option><option>3</option></select></label>
+  <label><input type="checkbox" id="emi"> Émissif</label>
+  <label><input type="checkbox" id="grille" checked> Emprise</label>
+  <button id="vue-pieces">Pièces</button>
+  <button id="vue-scene">Scène</button>
+  <button id="exporter">Exporter tout</button>
+  <span id="etat"></span>
+</header>
+<main id="vue" class="pieces"></main>
+<div id="journal"></div>
+<script type="module" src="atelier.mjs"></script>
+</body>
+</html>

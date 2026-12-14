@@ -1,0 +1,4176 @@
+{
+ "nom": "Sainte-Échelle — kit modulaire de bâtiments gothiques en coupe (2D, vue de côté)",
+ "version": "1.0.0",
+ "grille": {
+  "u": 32,
+  "travee": 128,
+  "pilier": 32,
+  "pas": 160,
+  "note": "valeurs en px @1x ; multiplier par 2 pour @2x"
+ },
+ "strates": {
+  "bas_fonds": {
+   "nom": "Les Bas-Fonds",
+   "prefixe": "bf",
+   "etage": 128,
+   "socle": 96,
+   "toit": 64
+  },
+  "bourg": {
+   "nom": "Le Bourg",
+   "prefixe": "bo",
+   "etage": 160,
+   "socle": 32,
+   "toit": 160
+  },
+  "hauteurs": {
+   "nom": "Les Hauteurs",
+   "prefixe": "ht",
+   "etage": 256,
+   "socle": 64,
+   "toit": 160
+  },
+  "structures": {
+   "nom": "Structures entre strates",
+   "prefixe": "st"
+  }
+ },
+ "conventions": {
+  "coordonnees": "px, origine en haut à gauche, y vers le bas",
+  "emprise": "case occupée sur la grille (w × h) ; les débords (corniches, flèches, ombres) sont dans les marges",
+  "pivot": "coin bas-gauche de l’emprise, en px de l’image @1x : (marge gauche, marge haute + hauteur d’emprise)",
+  "pivotNormalise": "pivot / taille de l’image (convention TexturePacker, Phaser, PixiJS)",
+  "emissive": "texture _emissive de même taille : noir = rien, couleur = lumière ; à composer en additif",
+  "largeurBatiment": "n travées → n × 160 + 32 px (pilier, travée, pilier, …, pilier)",
+  "ordreDessin": {
+   "general": "socle, puis étages de bas en haut (travées puis piliers), puis rang de toiture, puis sommet, puis accessoires",
+   "bas_fonds": "toits de travée puis têtes de poteau",
+   "bourg": "souches et noues (toit_pilier) puis pignons (toit_travee)",
+   "hauteurs": "versant (niveau toit_fond) puis gâbles ou balustrades, puis pinacles"
+  },
+  "tuiles": "tag tuile_h : se répète horizontalement sans couture ; tuile_v : verticalement"
+ },
+ "pieces": [
+  {
+   "id": "bf_travee_porte",
+   "nom": "Travée — porte de fortune",
+   "strate": "bas_fonds",
+   "categorie": "travee",
+   "niveau": "tous",
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 128,
+    "u": [
+     4,
+     4
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 128,
+    "h": 128
+   },
+   "pivot": {
+    "x": 0,
+    "y": 128
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/bas_fonds/bf_travee_porte.svg",
+    "png": "png/bas_fonds/bf_travee_porte.png",
+    "png2x": "png@2x/bas_fonds/bf_travee_porte.png",
+    "svgEmissive": "svg/bas_fonds/bf_travee_porte_emissive.svg",
+    "pngEmissive": "png/bas_fonds/bf_travee_porte_emissive.png",
+    "png2xEmissive": "png@2x/bas_fonds/bf_travee_porte_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/bas_fonds.json",
+    "cadre": {
+     "x": 326,
+     "y": 136,
+     "w": 128,
+     "h": 128
+    }
+   }
+  },
+  {
+   "id": "bf_travee_fenetre",
+   "nom": "Travée — fenêtre éclairée",
+   "strate": "bas_fonds",
+   "categorie": "travee",
+   "niveau": "tous",
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 128,
+    "u": [
+     4,
+     4
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 128,
+    "h": 128
+   },
+   "pivot": {
+    "x": 0,
+    "y": 128
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/bas_fonds/bf_travee_fenetre.svg",
+    "png": "png/bas_fonds/bf_travee_fenetre.png",
+    "png2x": "png@2x/bas_fonds/bf_travee_fenetre.png",
+    "svgEmissive": "svg/bas_fonds/bf_travee_fenetre_emissive.svg",
+    "pngEmissive": "png/bas_fonds/bf_travee_fenetre_emissive.png",
+    "png2xEmissive": "png@2x/bas_fonds/bf_travee_fenetre_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/bas_fonds.json",
+    "cadre": {
+     "x": 298,
+     "y": 314,
+     "w": 128,
+     "h": 128
+    }
+   }
+  },
+  {
+   "id": "bf_travee_condamnee",
+   "nom": "Travée — fenêtre condamnée",
+   "strate": "bas_fonds",
+   "categorie": "travee",
+   "niveau": "tous",
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 128,
+    "u": [
+     4,
+     4
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 128,
+    "h": 128
+   },
+   "pivot": {
+    "x": 0,
+    "y": 128
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/bas_fonds/bf_travee_condamnee.svg",
+    "png": "png/bas_fonds/bf_travee_condamnee.png",
+    "png2x": "png@2x/bas_fonds/bf_travee_condamnee.png"
+   },
+   "atlas": {
+    "json": "atlas/bas_fonds.json",
+    "cadre": {
+     "x": 164,
+     "y": 314,
+     "w": 128,
+     "h": 128
+    }
+   }
+  },
+  {
+   "id": "bf_travee_tole",
+   "nom": "Travée — rapiéçage de tôle",
+   "strate": "bas_fonds",
+   "categorie": "travee",
+   "niveau": "tous",
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 128,
+    "u": [
+     4,
+     4
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 128,
+    "h": 128
+   },
+   "pivot": {
+    "x": 0,
+    "y": 128
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/bas_fonds/bf_travee_tole.svg",
+    "png": "png/bas_fonds/bf_travee_tole.png",
+    "png2x": "png@2x/bas_fonds/bf_travee_tole.png",
+    "svgEmissive": "svg/bas_fonds/bf_travee_tole_emissive.svg",
+    "pngEmissive": "png/bas_fonds/bf_travee_tole_emissive.png",
+    "png2xEmissive": "png@2x/bas_fonds/bf_travee_tole_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/bas_fonds.json",
+    "cadre": {
+     "x": 432,
+     "y": 270,
+     "w": 128,
+     "h": 128
+    }
+   }
+  },
+  {
+   "id": "bf_travee_ruine",
+   "nom": "Travée — ruine gothique murée",
+   "strate": "bas_fonds",
+   "categorie": "travee",
+   "niveau": "tous",
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 128,
+    "u": [
+     4,
+     4
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 128,
+    "h": 128
+   },
+   "pivot": {
+    "x": 0,
+    "y": 128
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/bas_fonds/bf_travee_ruine.svg",
+    "png": "png/bas_fonds/bf_travee_ruine.png",
+    "png2x": "png@2x/bas_fonds/bf_travee_ruine.png",
+    "svgEmissive": "svg/bas_fonds/bf_travee_ruine_emissive.svg",
+    "pngEmissive": "png/bas_fonds/bf_travee_ruine_emissive.png",
+    "png2xEmissive": "png@2x/bas_fonds/bf_travee_ruine_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/bas_fonds.json",
+    "cadre": {
+     "x": 354,
+     "y": 2,
+     "w": 128,
+     "h": 128
+    }
+   }
+  },
+  {
+   "id": "bf_travee_linge",
+   "nom": "Travée — fenêtre et linge",
+   "strate": "bas_fonds",
+   "categorie": "travee",
+   "niveau": "tous",
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 128,
+    "u": [
+     4,
+     4
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 128,
+    "h": 128
+   },
+   "pivot": {
+    "x": 0,
+    "y": 128
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/bas_fonds/bf_travee_linge.svg",
+    "png": "png/bas_fonds/bf_travee_linge.png",
+    "png2x": "png@2x/bas_fonds/bf_travee_linge.png"
+   },
+   "atlas": {
+    "json": "atlas/bas_fonds.json",
+    "cadre": {
+     "x": 220,
+     "y": 2,
+     "w": 128,
+     "h": 128
+    }
+   }
+  },
+  {
+   "id": "bf_pilier_poteau",
+   "nom": "Pilier — poteau ligaturé",
+   "strate": "bas_fonds",
+   "categorie": "pilier",
+   "niveau": "tous",
+   "tags": [],
+   "emprise": {
+    "l": 32,
+    "h": 128,
+    "u": [
+     1,
+     4
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 6,
+    "b": 0
+   },
+   "image": {
+    "l": 38,
+    "h": 128
+   },
+   "pivot": {
+    "x": 0,
+    "y": 128
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/bas_fonds/bf_pilier_poteau.svg",
+    "png": "png/bas_fonds/bf_pilier_poteau.png",
+    "png2x": "png@2x/bas_fonds/bf_pilier_poteau.png"
+   },
+   "atlas": {
+    "json": "atlas/bas_fonds.json",
+    "cadre": {
+     "x": 460,
+     "y": 136,
+     "w": 38,
+     "h": 128
+    }
+   }
+  },
+  {
+   "id": "bf_pilier_tuyau",
+   "nom": "Pilier — poteau et descente d'eaux usées",
+   "strate": "bas_fonds",
+   "categorie": "pilier",
+   "niveau": "tous",
+   "tags": [],
+   "emprise": {
+    "l": 32,
+    "h": 128,
+    "u": [
+     1,
+     4
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 6,
+    "b": 0
+   },
+   "image": {
+    "l": 38,
+    "h": 128
+   },
+   "pivot": {
+    "x": 0,
+    "y": 128
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/bas_fonds/bf_pilier_tuyau.svg",
+    "png": "png/bas_fonds/bf_pilier_tuyau.png",
+    "png2x": "png@2x/bas_fonds/bf_pilier_tuyau.png"
+   },
+   "atlas": {
+    "json": "atlas/bas_fonds.json",
+    "cadre": {
+     "x": 488,
+     "y": 2,
+     "w": 38,
+     "h": 128
+    }
+   }
+  },
+  {
+   "id": "bf_socle_travee",
+   "nom": "Socle — pilotis contreventés",
+   "strate": "bas_fonds",
+   "categorie": "socle_travee",
+   "niveau": "tous",
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 96,
+    "u": [
+     4,
+     3
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 128,
+    "h": 96
+   },
+   "pivot": {
+    "x": 0,
+    "y": 96
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/bas_fonds/bf_socle_travee.svg",
+    "png": "png/bas_fonds/bf_socle_travee.png",
+    "png2x": "png@2x/bas_fonds/bf_socle_travee.png"
+   },
+   "atlas": {
+    "json": "atlas/bas_fonds.json",
+    "cadre": {
+     "x": 432,
+     "y": 404,
+     "w": 128,
+     "h": 96
+    }
+   }
+  },
+  {
+   "id": "bf_socle_pilier",
+   "nom": "Socle — pieu sur gravats",
+   "strate": "bas_fonds",
+   "categorie": "socle_pilier",
+   "niveau": "tous",
+   "tags": [],
+   "emprise": {
+    "l": 32,
+    "h": 96,
+    "u": [
+     1,
+     3
+    ]
+   },
+   "marges": {
+    "g": 10,
+    "h": 0,
+    "d": 10,
+    "b": 0
+   },
+   "image": {
+    "l": 52,
+    "h": 96
+   },
+   "pivot": {
+    "x": 10,
+    "y": 96
+   },
+   "pivotNormalise": {
+    "x": 0.192308,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/bas_fonds/bf_socle_pilier.svg",
+    "png": "png/bas_fonds/bf_socle_pilier.png",
+    "png2x": "png@2x/bas_fonds/bf_socle_pilier.png"
+   },
+   "atlas": {
+    "json": "atlas/bas_fonds.json",
+    "cadre": {
+     "x": 532,
+     "y": 2,
+     "w": 52,
+     "h": 96
+    }
+   }
+  },
+  {
+   "id": "bf_toit_tole_a",
+   "nom": "Toit — appentis de tôle (pente droite)",
+   "strate": "bas_fonds",
+   "categorie": "toit_travee",
+   "niveau": "tous",
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 64,
+    "u": [
+     4,
+     2
+    ]
+   },
+   "marges": {
+    "g": 14,
+    "h": 30,
+    "d": 14,
+    "b": 4
+   },
+   "image": {
+    "l": 156,
+    "h": 98
+   },
+   "pivot": {
+    "x": 14,
+    "y": 94
+   },
+   "pivotNormalise": {
+    "x": 0.089744,
+    "y": 0.959184
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/bas_fonds/bf_toit_tole_a.svg",
+    "png": "png/bas_fonds/bf_toit_tole_a.png",
+    "png2x": "png@2x/bas_fonds/bf_toit_tole_a.png"
+   },
+   "atlas": {
+    "json": "atlas/bas_fonds.json",
+    "cadre": {
+     "x": 2,
+     "y": 314,
+     "w": 156,
+     "h": 98
+    }
+   }
+  },
+  {
+   "id": "bf_toit_tole_b",
+   "nom": "Toit — appentis de planches (pente gauche)",
+   "strate": "bas_fonds",
+   "categorie": "toit_travee",
+   "niveau": "tous",
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 64,
+    "u": [
+     4,
+     2
+    ]
+   },
+   "marges": {
+    "g": 14,
+    "h": 30,
+    "d": 14,
+    "b": 4
+   },
+   "image": {
+    "l": 156,
+    "h": 98
+   },
+   "pivot": {
+    "x": 14,
+    "y": 94
+   },
+   "pivotNormalise": {
+    "x": 0.089744,
+    "y": 0.959184
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/bas_fonds/bf_toit_tole_b.svg",
+    "png": "png/bas_fonds/bf_toit_tole_b.png",
+    "png2x": "png@2x/bas_fonds/bf_toit_tole_b.png"
+   },
+   "atlas": {
+    "json": "atlas/bas_fonds.json",
+    "cadre": {
+     "x": 164,
+     "y": 210,
+     "w": 156,
+     "h": 98
+    }
+   }
+  },
+  {
+   "id": "bf_toit_poele",
+   "nom": "Toit — appentis et tuyau de poêle",
+   "strate": "bas_fonds",
+   "categorie": "toit_travee",
+   "niveau": "tous",
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 64,
+    "u": [
+     4,
+     2
+    ]
+   },
+   "marges": {
+    "g": 14,
+    "h": 30,
+    "d": 14,
+    "b": 4
+   },
+   "image": {
+    "l": 156,
+    "h": 98
+   },
+   "pivot": {
+    "x": 14,
+    "y": 94
+   },
+   "pivotNormalise": {
+    "x": 0.089744,
+    "y": 0.959184
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/bas_fonds/bf_toit_poele.svg",
+    "png": "png/bas_fonds/bf_toit_poele.png",
+    "png2x": "png@2x/bas_fonds/bf_toit_poele.png",
+    "svgEmissive": "svg/bas_fonds/bf_toit_poele_emissive.svg",
+    "pngEmissive": "png/bas_fonds/bf_toit_poele_emissive.png",
+    "png2xEmissive": "png@2x/bas_fonds/bf_toit_poele_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/bas_fonds.json",
+    "cadre": {
+     "x": 2,
+     "y": 210,
+     "w": 156,
+     "h": 98
+    }
+   }
+  },
+  {
+   "id": "bf_toit_pilier",
+   "nom": "Toit — tête de poteau à lanterne",
+   "strate": "bas_fonds",
+   "categorie": "toit_pilier",
+   "niveau": "tous",
+   "tags": [],
+   "emprise": {
+    "l": 32,
+    "h": 64,
+    "u": [
+     1,
+     2
+    ]
+   },
+   "marges": {
+    "g": 4,
+    "h": 34,
+    "d": 16,
+    "b": 0
+   },
+   "image": {
+    "l": 52,
+    "h": 98
+   },
+   "pivot": {
+    "x": 4,
+    "y": 98
+   },
+   "pivotNormalise": {
+    "x": 0.076923,
+    "y": 1
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/bas_fonds/bf_toit_pilier.svg",
+    "png": "png/bas_fonds/bf_toit_pilier.png",
+    "png2x": "png@2x/bas_fonds/bf_toit_pilier.png",
+    "svgEmissive": "svg/bas_fonds/bf_toit_pilier_emissive.svg",
+    "pngEmissive": "png/bas_fonds/bf_toit_pilier_emissive.png",
+    "png2xEmissive": "png@2x/bas_fonds/bf_toit_pilier_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/bas_fonds.json",
+    "cadre": {
+     "x": 504,
+     "y": 136,
+     "w": 52,
+     "h": 98
+    }
+   }
+  },
+  {
+   "id": "bf_sommet_vigie",
+   "nom": "Sommet — cabane de vigie",
+   "strate": "bas_fonds",
+   "categorie": "sommet",
+   "niveau": "tous",
+   "tags": [],
+   "emprise": {
+    "l": 192,
+    "h": 128,
+    "u": [
+     6,
+     4
+    ]
+   },
+   "marges": {
+    "g": 10,
+    "h": 70,
+    "d": 10,
+    "b": 4
+   },
+   "image": {
+    "l": 212,
+    "h": 202
+   },
+   "pivot": {
+    "x": 10,
+    "y": 198
+   },
+   "pivotNormalise": {
+    "x": 0.04717,
+    "y": 0.980198
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/bas_fonds/bf_sommet_vigie.svg",
+    "png": "png/bas_fonds/bf_sommet_vigie.png",
+    "png2x": "png@2x/bas_fonds/bf_sommet_vigie.png",
+    "svgEmissive": "svg/bas_fonds/bf_sommet_vigie_emissive.svg",
+    "pngEmissive": "png/bas_fonds/bf_sommet_vigie_emissive.png",
+    "png2xEmissive": "png@2x/bas_fonds/bf_sommet_vigie_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/bas_fonds.json",
+    "cadre": {
+     "x": 2,
+     "y": 2,
+     "w": 212,
+     "h": 202
+    }
+   }
+  },
+  {
+   "id": "bf_lanterne",
+   "nom": "Accessoire — lanterne à potence",
+   "strate": "bas_fonds",
+   "categorie": "accessoire",
+   "niveau": "tous",
+   "tags": [],
+   "emprise": {
+    "l": 32,
+    "h": 48,
+    "u": [
+     1,
+     1.5
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 16,
+    "b": 8
+   },
+   "image": {
+    "l": 48,
+    "h": 56
+   },
+   "pivot": {
+    "x": 0,
+    "y": 48
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 0.857143
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/bas_fonds/bf_lanterne.svg",
+    "png": "png/bas_fonds/bf_lanterne.png",
+    "png2x": "png@2x/bas_fonds/bf_lanterne.png",
+    "svgEmissive": "svg/bas_fonds/bf_lanterne_emissive.svg",
+    "pngEmissive": "png/bas_fonds/bf_lanterne_emissive.png",
+    "png2xEmissive": "png@2x/bas_fonds/bf_lanterne_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/bas_fonds.json",
+    "cadre": {
+     "x": 76,
+     "y": 448,
+     "w": 48,
+     "h": 56
+    }
+   }
+  },
+  {
+   "id": "bf_enseigne",
+   "nom": "Accessoire — enseigne de taverne",
+   "strate": "bas_fonds",
+   "categorie": "accessoire",
+   "niveau": "tous",
+   "tags": [],
+   "emprise": {
+    "l": 64,
+    "h": 64,
+    "u": [
+     2,
+     2
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 4,
+    "b": 6
+   },
+   "image": {
+    "l": 68,
+    "h": 70
+   },
+   "pivot": {
+    "x": 0,
+    "y": 64
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 0.914286
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/bas_fonds/bf_enseigne.svg",
+    "png": "png/bas_fonds/bf_enseigne.png",
+    "png2x": "png@2x/bas_fonds/bf_enseigne.png"
+   },
+   "atlas": {
+    "json": "atlas/bas_fonds.json",
+    "cadre": {
+     "x": 2,
+     "y": 418,
+     "w": 68,
+     "h": 70
+    }
+   }
+  },
+  {
+   "id": "bo_rdc_porte",
+   "nom": "Rez-de-chaussée — porte en arc brisé",
+   "strate": "bourg",
+   "categorie": "travee",
+   "niveau": "rdc",
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 160,
+    "u": [
+     4,
+     5
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 128,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0,
+    "y": 160
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/bourg/bo_rdc_porte.svg",
+    "png": "png/bourg/bo_rdc_porte.png",
+    "png2x": "png@2x/bourg/bo_rdc_porte.png"
+   },
+   "atlas": {
+    "json": "atlas/bourg.json",
+    "cadre": {
+     "x": 850,
+     "y": 2,
+     "w": 128,
+     "h": 160
+    }
+   }
+  },
+  {
+   "id": "bo_rdc_echoppe",
+   "nom": "Rez-de-chaussée — échoppe à étal",
+   "strate": "bourg",
+   "categorie": "travee",
+   "niveau": "rdc",
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 160,
+    "u": [
+     4,
+     5
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 128,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0,
+    "y": 160
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/bourg/bo_rdc_echoppe.svg",
+    "png": "png/bourg/bo_rdc_echoppe.png",
+    "png2x": "png@2x/bourg/bo_rdc_echoppe.png",
+    "svgEmissive": "svg/bourg/bo_rdc_echoppe_emissive.svg",
+    "pngEmissive": "png/bourg/bo_rdc_echoppe_emissive.png",
+    "png2xEmissive": "png@2x/bourg/bo_rdc_echoppe_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/bourg.json",
+    "cadre": {
+     "x": 582,
+     "y": 176,
+     "w": 128,
+     "h": 160
+    }
+   }
+  },
+  {
+   "id": "bo_rdc_fenetre",
+   "nom": "Rez-de-chaussée — croisée à barreaux",
+   "strate": "bourg",
+   "categorie": "travee",
+   "niveau": "rdc",
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 160,
+    "u": [
+     4,
+     5
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 128,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0,
+    "y": 160
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/bourg/bo_rdc_fenetre.svg",
+    "png": "png/bourg/bo_rdc_fenetre.png",
+    "png2x": "png@2x/bourg/bo_rdc_fenetre.png",
+    "svgEmissive": "svg/bourg/bo_rdc_fenetre_emissive.svg",
+    "pngEmissive": "png/bourg/bo_rdc_fenetre_emissive.png",
+    "png2xEmissive": "png@2x/bourg/bo_rdc_fenetre_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/bourg.json",
+    "cadre": {
+     "x": 582,
+     "y": 342,
+     "w": 128,
+     "h": 160
+    }
+   }
+  },
+  {
+   "id": "bo_rdc_forge",
+   "nom": "Rez-de-chaussée — forge ouverte",
+   "strate": "bourg",
+   "categorie": "travee",
+   "niveau": "rdc",
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 160,
+    "u": [
+     4,
+     5
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 128,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0,
+    "y": 160
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/bourg/bo_rdc_forge.svg",
+    "png": "png/bourg/bo_rdc_forge.png",
+    "png2x": "png@2x/bourg/bo_rdc_forge.png",
+    "svgEmissive": "svg/bourg/bo_rdc_forge_emissive.svg",
+    "pngEmissive": "png/bourg/bo_rdc_forge_emissive.png",
+    "png2xEmissive": "png@2x/bourg/bo_rdc_forge_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/bourg.json",
+    "cadre": {
+     "x": 716,
+     "y": 2,
+     "w": 128,
+     "h": 160
+    }
+   }
+  },
+  {
+   "id": "bo_etage_fenetre",
+   "nom": "Étage — colombage et fenêtre fleurie",
+   "strate": "bourg",
+   "categorie": "travee",
+   "niveau": "etage",
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 160,
+    "u": [
+     4,
+     5
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 8
+   },
+   "image": {
+    "l": 128,
+    "h": 168
+   },
+   "pivot": {
+    "x": 0,
+    "y": 160
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 0.952381
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/bourg/bo_etage_fenetre.svg",
+    "png": "png/bourg/bo_etage_fenetre.png",
+    "png2x": "png@2x/bourg/bo_etage_fenetre.png",
+    "svgEmissive": "svg/bourg/bo_etage_fenetre_emissive.svg",
+    "pngEmissive": "png/bourg/bo_etage_fenetre_emissive.png",
+    "png2xEmissive": "png@2x/bourg/bo_etage_fenetre_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/bourg.json",
+    "cadre": {
+     "x": 582,
+     "y": 2,
+     "w": 128,
+     "h": 168
+    }
+   }
+  },
+  {
+   "id": "bo_etage_double",
+   "nom": "Étage — deux fenêtres à volets",
+   "strate": "bourg",
+   "categorie": "travee",
+   "niveau": "etage",
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 160,
+    "u": [
+     4,
+     5
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 8
+   },
+   "image": {
+    "l": 128,
+    "h": 168
+   },
+   "pivot": {
+    "x": 0,
+    "y": 160
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 0.952381
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/bourg/bo_etage_double.svg",
+    "png": "png/bourg/bo_etage_double.png",
+    "png2x": "png@2x/bourg/bo_etage_double.png"
+   },
+   "atlas": {
+    "json": "atlas/bourg.json",
+    "cadre": {
+     "x": 448,
+     "y": 176,
+     "w": 128,
+     "h": 168
+    }
+   }
+  },
+  {
+   "id": "bo_etage_croix",
+   "nom": "Étage — colombage en losange",
+   "strate": "bourg",
+   "categorie": "travee",
+   "niveau": "etage",
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 160,
+    "u": [
+     4,
+     5
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 8
+   },
+   "image": {
+    "l": 128,
+    "h": 168
+   },
+   "pivot": {
+    "x": 0,
+    "y": 160
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 0.952381
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/bourg/bo_etage_croix.svg",
+    "png": "png/bourg/bo_etage_croix.png",
+    "png2x": "png@2x/bourg/bo_etage_croix.png",
+    "svgEmissive": "svg/bourg/bo_etage_croix_emissive.svg",
+    "pngEmissive": "png/bourg/bo_etage_croix_emissive.png",
+    "png2xEmissive": "png@2x/bourg/bo_etage_croix_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/bourg.json",
+    "cadre": {
+     "x": 448,
+     "y": 2,
+     "w": 128,
+     "h": 168
+    }
+   }
+  },
+  {
+   "id": "bo_etage_oriel",
+   "nom": "Étage — oriel en encorbellement",
+   "strate": "bourg",
+   "categorie": "travee",
+   "niveau": "etage",
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 160,
+    "u": [
+     4,
+     5
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 6,
+    "d": 0,
+    "b": 8
+   },
+   "image": {
+    "l": 128,
+    "h": 174
+   },
+   "pivot": {
+    "x": 0,
+    "y": 166
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 0.954023
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/bourg/bo_etage_oriel.svg",
+    "png": "png/bourg/bo_etage_oriel.png",
+    "png2x": "png@2x/bourg/bo_etage_oriel.png",
+    "svgEmissive": "svg/bourg/bo_etage_oriel_emissive.svg",
+    "pngEmissive": "png/bourg/bo_etage_oriel_emissive.png",
+    "png2xEmissive": "png@2x/bourg/bo_etage_oriel_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/bourg.json",
+    "cadre": {
+     "x": 2,
+     "y": 330,
+     "w": 128,
+     "h": 174
+    }
+   }
+  },
+  {
+   "id": "bo_pilier_rdc",
+   "nom": "Pilier — chaîne d'angle en pierre",
+   "strate": "bourg",
+   "categorie": "pilier",
+   "niveau": "rdc",
+   "tags": [],
+   "emprise": {
+    "l": 32,
+    "h": 160,
+    "u": [
+     1,
+     5
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 5,
+    "b": 0
+   },
+   "image": {
+    "l": 37,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0,
+    "y": 160
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/bourg/bo_pilier_rdc.svg",
+    "png": "png/bourg/bo_pilier_rdc.png",
+    "png2x": "png@2x/bourg/bo_pilier_rdc.png"
+   },
+   "atlas": {
+    "json": "atlas/bourg.json",
+    "cadre": {
+     "x": 179,
+     "y": 330,
+     "w": 37,
+     "h": 160
+    }
+   }
+  },
+  {
+   "id": "bo_pilier_etage",
+   "nom": "Pilier — poteau cornier sculpté",
+   "strate": "bourg",
+   "categorie": "pilier",
+   "niveau": "etage",
+   "tags": [],
+   "emprise": {
+    "l": 32,
+    "h": 160,
+    "u": [
+     1,
+     5
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 5,
+    "b": 8
+   },
+   "image": {
+    "l": 37,
+    "h": 168
+   },
+   "pivot": {
+    "x": 0,
+    "y": 160
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 0.952381
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/bourg/bo_pilier_etage.svg",
+    "png": "png/bourg/bo_pilier_etage.png",
+    "png2x": "png@2x/bourg/bo_pilier_etage.png"
+   },
+   "atlas": {
+    "json": "atlas/bourg.json",
+    "cadre": {
+     "x": 136,
+     "y": 330,
+     "w": 37,
+     "h": 168
+    }
+   }
+  },
+  {
+   "id": "bo_socle_travee",
+   "nom": "Socle — soubassement à soupirail",
+   "strate": "bourg",
+   "categorie": "socle_travee",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 32,
+    "u": [
+     4,
+     1
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 128,
+    "h": 32
+   },
+   "pivot": {
+    "x": 0,
+    "y": 32
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/bourg/bo_socle_travee.svg",
+    "png": "png/bourg/bo_socle_travee.png",
+    "png2x": "png@2x/bourg/bo_socle_travee.png"
+   },
+   "atlas": {
+    "json": "atlas/bourg.json",
+    "cadre": {
+     "x": 448,
+     "y": 350,
+     "w": 128,
+     "h": 32
+    }
+   }
+  },
+  {
+   "id": "bo_socle_pilier",
+   "nom": "Socle — dé de pierre",
+   "strate": "bourg",
+   "categorie": "socle_pilier",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 32,
+    "h": 32,
+    "u": [
+     1,
+     1
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 5,
+    "b": 0
+   },
+   "image": {
+    "l": 37,
+    "h": 32
+   },
+   "pivot": {
+    "x": 0,
+    "y": 32
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/bourg/bo_socle_pilier.svg",
+    "png": "png/bourg/bo_socle_pilier.png",
+    "png2x": "png@2x/bourg/bo_socle_pilier.png"
+   },
+   "atlas": {
+    "json": "atlas/bourg.json",
+    "cadre": {
+     "x": 222,
+     "y": 454,
+     "w": 37,
+     "h": 32
+    }
+   }
+  },
+  {
+   "id": "bo_pignon",
+   "nom": "Toit — pignon sur rue à colombages",
+   "strate": "bourg",
+   "categorie": "toit_travee",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 160,
+    "u": [
+     4,
+     5
+    ]
+   },
+   "marges": {
+    "g": 12,
+    "h": 30,
+    "d": 12,
+    "b": 8
+   },
+   "image": {
+    "l": 152,
+    "h": 198
+   },
+   "pivot": {
+    "x": 12,
+    "y": 190
+   },
+   "pivotNormalise": {
+    "x": 0.078947,
+    "y": 0.959596
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/bourg/bo_pignon.svg",
+    "png": "png/bourg/bo_pignon.png",
+    "png2x": "png@2x/bourg/bo_pignon.png",
+    "svgEmissive": "svg/bourg/bo_pignon_emissive.svg",
+    "pngEmissive": "png/bourg/bo_pignon_emissive.png",
+    "png2xEmissive": "png@2x/bourg/bo_pignon_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/bourg.json",
+    "cadre": {
+     "x": 290,
+     "y": 2,
+     "w": 152,
+     "h": 198
+    }
+   }
+  },
+  {
+   "id": "bo_pignon_poulie",
+   "nom": "Toit — pignon d'entrepôt à poulie",
+   "strate": "bourg",
+   "categorie": "toit_travee",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 160,
+    "u": [
+     4,
+     5
+    ]
+   },
+   "marges": {
+    "g": 12,
+    "h": 30,
+    "d": 12,
+    "b": 8
+   },
+   "image": {
+    "l": 152,
+    "h": 198
+   },
+   "pivot": {
+    "x": 12,
+    "y": 190
+   },
+   "pivotNormalise": {
+    "x": 0.078947,
+    "y": 0.959596
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/bourg/bo_pignon_poulie.svg",
+    "png": "png/bourg/bo_pignon_poulie.png",
+    "png2x": "png@2x/bourg/bo_pignon_poulie.png",
+    "svgEmissive": "svg/bourg/bo_pignon_poulie_emissive.svg",
+    "pngEmissive": "png/bourg/bo_pignon_poulie_emissive.png",
+    "png2xEmissive": "png@2x/bourg/bo_pignon_poulie_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/bourg.json",
+    "cadre": {
+     "x": 290,
+     "y": 206,
+     "w": 152,
+     "h": 198
+    }
+   }
+  },
+  {
+   "id": "bo_toit_cheminee",
+   "nom": "Toit — souche de cheminée",
+   "strate": "bourg",
+   "categorie": "toit_pilier",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 32,
+    "h": 160,
+    "u": [
+     1,
+     5
+    ]
+   },
+   "marges": {
+    "g": 10,
+    "h": 60,
+    "d": 10,
+    "b": 0
+   },
+   "image": {
+    "l": 52,
+    "h": 220
+   },
+   "pivot": {
+    "x": 10,
+    "y": 220
+   },
+   "pivotNormalise": {
+    "x": 0.192308,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/bourg/bo_toit_cheminee.svg",
+    "png": "png/bourg/bo_toit_cheminee.png",
+    "png2x": "png@2x/bourg/bo_toit_cheminee.png"
+   },
+   "atlas": {
+    "json": "atlas/bourg.json",
+    "cadre": {
+     "x": 232,
+     "y": 2,
+     "w": 52,
+     "h": 220
+    }
+   }
+  },
+  {
+   "id": "bo_toit_cheneau",
+   "nom": "Toit — noue et chéneau",
+   "strate": "bourg",
+   "categorie": "toit_pilier",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 32,
+    "h": 160,
+    "u": [
+     1,
+     5
+    ]
+   },
+   "marges": {
+    "g": 10,
+    "h": 60,
+    "d": 10,
+    "b": 0
+   },
+   "image": {
+    "l": 52,
+    "h": 220
+   },
+   "pivot": {
+    "x": 10,
+    "y": 220
+   },
+   "pivotNormalise": {
+    "x": 0.192308,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/bourg/bo_toit_cheneau.svg",
+    "png": "png/bourg/bo_toit_cheneau.png",
+    "png2x": "png@2x/bourg/bo_toit_cheneau.png"
+   },
+   "atlas": {
+    "json": "atlas/bourg.json",
+    "cadre": {
+     "x": 232,
+     "y": 228,
+     "w": 52,
+     "h": 220
+    }
+   }
+  },
+  {
+   "id": "bo_sommet_tourelle",
+   "nom": "Sommet — toit conique de tourelle",
+   "strate": "bourg",
+   "categorie": "sommet",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 192,
+    "h": 256,
+    "u": [
+     6,
+     8
+    ]
+   },
+   "marges": {
+    "g": 16,
+    "h": 60,
+    "d": 16,
+    "b": 6
+   },
+   "image": {
+    "l": 224,
+    "h": 322
+   },
+   "pivot": {
+    "x": 16,
+    "y": 316
+   },
+   "pivotNormalise": {
+    "x": 0.071429,
+    "y": 0.981366
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/bourg/bo_sommet_tourelle.svg",
+    "png": "png/bourg/bo_sommet_tourelle.png",
+    "png2x": "png@2x/bourg/bo_sommet_tourelle.png",
+    "svgEmissive": "svg/bourg/bo_sommet_tourelle_emissive.svg",
+    "pngEmissive": "png/bourg/bo_sommet_tourelle_emissive.png",
+    "png2xEmissive": "png@2x/bourg/bo_sommet_tourelle_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/bourg.json",
+    "cadre": {
+     "x": 2,
+     "y": 2,
+     "w": 224,
+     "h": 322
+    }
+   }
+  },
+  {
+   "id": "bo_lanterne_murale",
+   "nom": "Accessoire — lanterne murale en fer",
+   "strate": "bourg",
+   "categorie": "accessoire",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 32,
+    "h": 48,
+    "u": [
+     1,
+     1.5
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 4,
+    "d": 10,
+    "b": 12
+   },
+   "image": {
+    "l": 42,
+    "h": 64
+   },
+   "pivot": {
+    "x": 0,
+    "y": 52
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 0.8125
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/bourg/bo_lanterne_murale.svg",
+    "png": "png/bourg/bo_lanterne_murale.png",
+    "png2x": "png@2x/bourg/bo_lanterne_murale.png",
+    "svgEmissive": "svg/bourg/bo_lanterne_murale_emissive.svg",
+    "pngEmissive": "png/bourg/bo_lanterne_murale_emissive.png",
+    "png2xEmissive": "png@2x/bourg/bo_lanterne_murale_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/bourg.json",
+    "cadre": {
+     "x": 446,
+     "y": 410,
+     "w": 42,
+     "h": 64
+    }
+   }
+  },
+  {
+   "id": "bo_enseigne_botte",
+   "nom": "Accessoire — enseigne de cordonnier",
+   "strate": "bourg",
+   "categorie": "accessoire",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 64,
+    "h": 64,
+    "u": [
+     2,
+     2
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 8,
+    "b": 6
+   },
+   "image": {
+    "l": 72,
+    "h": 70
+   },
+   "pivot": {
+    "x": 0,
+    "y": 64
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 0.914286
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/bourg/bo_enseigne_botte.svg",
+    "png": "png/bourg/bo_enseigne_botte.png",
+    "png2x": "png@2x/bourg/bo_enseigne_botte.png"
+   },
+   "atlas": {
+    "json": "atlas/bourg.json",
+    "cadre": {
+     "x": 290,
+     "y": 410,
+     "w": 72,
+     "h": 70
+    }
+   }
+  },
+  {
+   "id": "bo_enseigne_cle",
+   "nom": "Accessoire — enseigne de serrurier",
+   "strate": "bourg",
+   "categorie": "accessoire",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 64,
+    "h": 64,
+    "u": [
+     2,
+     2
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 8,
+    "b": 6
+   },
+   "image": {
+    "l": 72,
+    "h": 70
+   },
+   "pivot": {
+    "x": 0,
+    "y": 64
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 0.914286
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/bourg/bo_enseigne_cle.svg",
+    "png": "png/bourg/bo_enseigne_cle.png",
+    "png2x": "png@2x/bourg/bo_enseigne_cle.png"
+   },
+   "atlas": {
+    "json": "atlas/bourg.json",
+    "cadre": {
+     "x": 368,
+     "y": 410,
+     "w": 72,
+     "h": 70
+    }
+   }
+  },
+  {
+   "id": "ht_rdc_portail",
+   "nom": "Rez-de-chaussée — portail à voussures",
+   "strate": "hauteurs",
+   "categorie": "travee",
+   "niveau": "rdc",
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 256,
+    "u": [
+     4,
+     8
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 128,
+    "h": 256
+   },
+   "pivot": {
+    "x": 0,
+    "y": 256
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/hauteurs/ht_rdc_portail.svg",
+    "png": "png/hauteurs/ht_rdc_portail.png",
+    "png2x": "png@2x/hauteurs/ht_rdc_portail.png"
+   },
+   "atlas": {
+    "json": "atlas/hauteurs.json",
+    "cadre": {
+     "x": 634,
+     "y": 264,
+     "w": 128,
+     "h": 256
+    }
+   }
+  },
+  {
+   "id": "ht_rdc_arcade",
+   "nom": "Rez-de-chaussée — arcade de galerie",
+   "strate": "hauteurs",
+   "categorie": "travee",
+   "niveau": "rdc",
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 256,
+    "u": [
+     4,
+     8
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 128,
+    "h": 256
+   },
+   "pivot": {
+    "x": 0,
+    "y": 256
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/hauteurs/ht_rdc_arcade.svg",
+    "png": "png/hauteurs/ht_rdc_arcade.png",
+    "png2x": "png@2x/hauteurs/ht_rdc_arcade.png",
+    "svgEmissive": "svg/hauteurs/ht_rdc_arcade_emissive.svg",
+    "pngEmissive": "png/hauteurs/ht_rdc_arcade_emissive.png",
+    "png2xEmissive": "png@2x/hauteurs/ht_rdc_arcade_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/hauteurs.json",
+    "cadre": {
+     "x": 760,
+     "y": 2,
+     "w": 128,
+     "h": 256
+    }
+   }
+  },
+  {
+   "id": "ht_rdc_fenetre",
+   "nom": "Rez-de-chaussée — baie géminée à vitraux",
+   "strate": "hauteurs",
+   "categorie": "travee",
+   "niveau": "rdc",
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 256,
+    "u": [
+     4,
+     8
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 128,
+    "h": 256
+   },
+   "pivot": {
+    "x": 0,
+    "y": 256
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/hauteurs/ht_rdc_fenetre.svg",
+    "png": "png/hauteurs/ht_rdc_fenetre.png",
+    "png2x": "png@2x/hauteurs/ht_rdc_fenetre.png",
+    "svgEmissive": "svg/hauteurs/ht_rdc_fenetre_emissive.svg",
+    "pngEmissive": "png/hauteurs/ht_rdc_fenetre_emissive.png",
+    "png2xEmissive": "png@2x/hauteurs/ht_rdc_fenetre_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/hauteurs.json",
+    "cadre": {
+     "x": 500,
+     "y": 264,
+     "w": 128,
+     "h": 256
+    }
+   }
+  },
+  {
+   "id": "ht_rdc_mur",
+   "nom": "Rez-de-chaussée — arcature et blason",
+   "strate": "hauteurs",
+   "categorie": "travee",
+   "niveau": "rdc",
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 256,
+    "u": [
+     4,
+     8
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 128,
+    "h": 256
+   },
+   "pivot": {
+    "x": 0,
+    "y": 256
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/hauteurs/ht_rdc_mur.svg",
+    "png": "png/hauteurs/ht_rdc_mur.png",
+    "png2x": "png@2x/hauteurs/ht_rdc_mur.png"
+   },
+   "atlas": {
+    "json": "atlas/hauteurs.json",
+    "cadre": {
+     "x": 500,
+     "y": 526,
+     "w": 128,
+     "h": 256
+    }
+   }
+  },
+  {
+   "id": "ht_etage_vitrail",
+   "nom": "Étage — grande baie à remplage et vitraux",
+   "strate": "hauteurs",
+   "categorie": "travee",
+   "niveau": "etage",
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 256,
+    "u": [
+     4,
+     8
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 128,
+    "h": 256
+   },
+   "pivot": {
+    "x": 0,
+    "y": 256
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/hauteurs/ht_etage_vitrail.svg",
+    "png": "png/hauteurs/ht_etage_vitrail.png",
+    "png2x": "png@2x/hauteurs/ht_etage_vitrail.png",
+    "svgEmissive": "svg/hauteurs/ht_etage_vitrail_emissive.svg",
+    "pngEmissive": "png/hauteurs/ht_etage_vitrail_emissive.png",
+    "png2xEmissive": "png@2x/hauteurs/ht_etage_vitrail_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/hauteurs.json",
+    "cadre": {
+     "x": 626,
+     "y": 2,
+     "w": 128,
+     "h": 256
+    }
+   }
+  },
+  {
+   "id": "ht_etage_lancette",
+   "nom": "Étage — lancette sous accolade",
+   "strate": "hauteurs",
+   "categorie": "travee",
+   "niveau": "etage",
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 256,
+    "u": [
+     4,
+     8
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 128,
+    "h": 256
+   },
+   "pivot": {
+    "x": 0,
+    "y": 256
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/hauteurs/ht_etage_lancette.svg",
+    "png": "png/hauteurs/ht_etage_lancette.png",
+    "png2x": "png@2x/hauteurs/ht_etage_lancette.png",
+    "svgEmissive": "svg/hauteurs/ht_etage_lancette_emissive.svg",
+    "pngEmissive": "png/hauteurs/ht_etage_lancette_emissive.png",
+    "png2xEmissive": "png@2x/hauteurs/ht_etage_lancette_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/hauteurs.json",
+    "cadre": {
+     "x": 358,
+     "y": 2,
+     "w": 128,
+     "h": 256
+    }
+   }
+  },
+  {
+   "id": "ht_etage_balcon",
+   "nom": "Étage — porte-fenêtre à balcon et bannières",
+   "strate": "hauteurs",
+   "categorie": "travee",
+   "niveau": "etage",
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 256,
+    "u": [
+     4,
+     8
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 12
+   },
+   "image": {
+    "l": 128,
+    "h": 268
+   },
+   "pivot": {
+    "x": 0,
+    "y": 256
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 0.955224
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/hauteurs/ht_etage_balcon.svg",
+    "png": "png/hauteurs/ht_etage_balcon.png",
+    "png2x": "png@2x/hauteurs/ht_etage_balcon.png",
+    "svgEmissive": "svg/hauteurs/ht_etage_balcon_emissive.svg",
+    "pngEmissive": "png/hauteurs/ht_etage_balcon_emissive.png",
+    "png2xEmissive": "png@2x/hauteurs/ht_etage_balcon_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/hauteurs.json",
+    "cadre": {
+     "x": 224,
+     "y": 2,
+     "w": 128,
+     "h": 268
+    }
+   }
+  },
+  {
+   "id": "ht_etage_niche",
+   "nom": "Étage — statue sous dais",
+   "strate": "hauteurs",
+   "categorie": "travee",
+   "niveau": "etage",
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 256,
+    "u": [
+     4,
+     8
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 128,
+    "h": 256
+   },
+   "pivot": {
+    "x": 0,
+    "y": 256
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/hauteurs/ht_etage_niche.svg",
+    "png": "png/hauteurs/ht_etage_niche.png",
+    "png2x": "png@2x/hauteurs/ht_etage_niche.png"
+   },
+   "atlas": {
+    "json": "atlas/hauteurs.json",
+    "cadre": {
+     "x": 492,
+     "y": 2,
+     "w": 128,
+     "h": 256
+    }
+   }
+  },
+  {
+   "id": "ht_rosace",
+   "nom": "Spécial — rosace (2 travées + pilier)",
+   "strate": "hauteurs",
+   "categorie": "special",
+   "niveau": "etage",
+   "tags": [
+    "occupe_2_travees"
+   ],
+   "emprise": {
+    "l": 288,
+    "h": 256,
+    "u": [
+     9,
+     8
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 288,
+    "h": 256
+   },
+   "pivot": {
+    "x": 0,
+    "y": 256
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/hauteurs/ht_rosace.svg",
+    "png": "png/hauteurs/ht_rosace.png",
+    "png2x": "png@2x/hauteurs/ht_rosace.png",
+    "svgEmissive": "svg/hauteurs/ht_rosace_emissive.svg",
+    "pngEmissive": "png/hauteurs/ht_rosace_emissive.png",
+    "png2xEmissive": "png@2x/hauteurs/ht_rosace_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/hauteurs.json",
+    "cadre": {
+     "x": 206,
+     "y": 512,
+     "w": 288,
+     "h": 256
+    }
+   }
+  },
+  {
+   "id": "ht_contrefort_rdc",
+   "nom": "Pilier — contrefort à larmiers",
+   "strate": "hauteurs",
+   "categorie": "pilier",
+   "niveau": "rdc",
+   "tags": [],
+   "emprise": {
+    "l": 32,
+    "h": 256,
+    "u": [
+     1,
+     8
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 14,
+    "b": 0
+   },
+   "image": {
+    "l": 46,
+    "h": 256
+   },
+   "pivot": {
+    "x": 0,
+    "y": 256
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/hauteurs/ht_contrefort_rdc.svg",
+    "png": "png/hauteurs/ht_contrefort_rdc.png",
+    "png2x": "png@2x/hauteurs/ht_contrefort_rdc.png"
+   },
+   "atlas": {
+    "json": "atlas/hauteurs.json",
+    "cadre": {
+     "x": 946,
+     "y": 2,
+     "w": 46,
+     "h": 256
+    }
+   }
+  },
+  {
+   "id": "ht_contrefort_etage",
+   "nom": "Pilier — contrefort à niche et statuette",
+   "strate": "hauteurs",
+   "categorie": "pilier",
+   "niveau": "etage",
+   "tags": [],
+   "emprise": {
+    "l": 32,
+    "h": 256,
+    "u": [
+     1,
+     8
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 14,
+    "b": 0
+   },
+   "image": {
+    "l": 46,
+    "h": 256
+   },
+   "pivot": {
+    "x": 0,
+    "y": 256
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/hauteurs/ht_contrefort_etage.svg",
+    "png": "png/hauteurs/ht_contrefort_etage.png",
+    "png2x": "png@2x/hauteurs/ht_contrefort_etage.png"
+   },
+   "atlas": {
+    "json": "atlas/hauteurs.json",
+    "cadre": {
+     "x": 894,
+     "y": 2,
+     "w": 46,
+     "h": 256
+    }
+   }
+  },
+  {
+   "id": "ht_socle_travee",
+   "nom": "Socle — soubassement mouluré à quadrilobes",
+   "strate": "hauteurs",
+   "categorie": "socle_travee",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 64,
+    "u": [
+     4,
+     2
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 128,
+    "h": 64
+   },
+   "pivot": {
+    "x": 0,
+    "y": 64
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/hauteurs/ht_socle_travee.svg",
+    "png": "png/hauteurs/ht_socle_travee.png",
+    "png2x": "png@2x/hauteurs/ht_socle_travee.png"
+   },
+   "atlas": {
+    "json": "atlas/hauteurs.json",
+    "cadre": {
+     "x": 260,
+     "y": 844,
+     "w": 128,
+     "h": 64
+    }
+   }
+  },
+  {
+   "id": "ht_socle_pilier",
+   "nom": "Socle — dé mouluré",
+   "strate": "hauteurs",
+   "categorie": "socle_pilier",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 32,
+    "h": 64,
+    "u": [
+     1,
+     2
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 14,
+    "b": 0
+   },
+   "image": {
+    "l": 46,
+    "h": 64
+   },
+   "pivot": {
+    "x": 0,
+    "y": 64
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/hauteurs/ht_socle_pilier.svg",
+    "png": "png/hauteurs/ht_socle_pilier.png",
+    "png2x": "png@2x/hauteurs/ht_socle_pilier.png"
+   },
+   "atlas": {
+    "json": "atlas/hauteurs.json",
+    "cadre": {
+     "x": 340,
+     "y": 914,
+     "w": 46,
+     "h": 64
+    }
+   }
+  },
+  {
+   "id": "ht_gable",
+   "nom": "Toit — gâble ajouré sur balustrade",
+   "strate": "hauteurs",
+   "categorie": "toit_travee",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 160,
+    "u": [
+     4,
+     5
+    ]
+   },
+   "marges": {
+    "g": 8,
+    "h": 30,
+    "d": 8,
+    "b": 0
+   },
+   "image": {
+    "l": 144,
+    "h": 190
+   },
+   "pivot": {
+    "x": 8,
+    "y": 190
+   },
+   "pivotNormalise": {
+    "x": 0.055556,
+    "y": 1
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/hauteurs/ht_gable.svg",
+    "png": "png/hauteurs/ht_gable.png",
+    "png2x": "png@2x/hauteurs/ht_gable.png",
+    "svgEmissive": "svg/hauteurs/ht_gable_emissive.svg",
+    "pngEmissive": "png/hauteurs/ht_gable_emissive.png",
+    "png2xEmissive": "png@2x/hauteurs/ht_gable_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/hauteurs.json",
+    "cadre": {
+     "x": 224,
+     "y": 276,
+     "w": 144,
+     "h": 190
+    }
+   }
+  },
+  {
+   "id": "ht_balustrade",
+   "nom": "Toit — balustrade de terrasse",
+   "strate": "hauteurs",
+   "categorie": "toit_travee",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 64,
+    "u": [
+     4,
+     2
+    ]
+   },
+   "marges": {
+    "g": 2,
+    "h": 0,
+    "d": 2,
+    "b": 0
+   },
+   "image": {
+    "l": 132,
+    "h": 64
+   },
+   "pivot": {
+    "x": 2,
+    "y": 64
+   },
+   "pivotNormalise": {
+    "x": 0.015152,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/hauteurs/ht_balustrade.svg",
+    "png": "png/hauteurs/ht_balustrade.png",
+    "png2x": "png@2x/hauteurs/ht_balustrade.png"
+   },
+   "atlas": {
+    "json": "atlas/hauteurs.json",
+    "cadre": {
+     "x": 260,
+     "y": 774,
+     "w": 132,
+     "h": 64
+    }
+   }
+  },
+  {
+   "id": "ht_toit_fond",
+   "nom": "Toit — versant d'ardoise à crête dorée (tuile 1 u répétable)",
+   "strate": "hauteurs",
+   "categorie": "toit_travee",
+   "niveau": "toit_fond",
+   "tags": [
+    "tuile_h"
+   ],
+   "emprise": {
+    "l": 32,
+    "h": 160,
+    "u": [
+     1,
+     5
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 32,
+    "h": 160
+   },
+   "pivot": {
+    "x": 0,
+    "y": 160
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/hauteurs/ht_toit_fond.svg",
+    "png": "png/hauteurs/ht_toit_fond.png",
+    "png2x": "png@2x/hauteurs/ht_toit_fond.png"
+   },
+   "atlas": {
+    "json": "atlas/hauteurs.json",
+    "cadre": {
+     "x": 158,
+     "y": 834,
+     "w": 32,
+     "h": 160
+    }
+   }
+  },
+  {
+   "id": "ht_toit_fond_g",
+   "nom": "Toit — croupe gauche du versant",
+   "strate": "hauteurs",
+   "categorie": "toit_travee",
+   "niveau": "toit_fond",
+   "tags": [],
+   "emprise": {
+    "l": 64,
+    "h": 160,
+    "u": [
+     2,
+     5
+    ]
+   },
+   "marges": {
+    "g": 2,
+    "h": 6,
+    "d": 6,
+    "b": 0
+   },
+   "image": {
+    "l": 72,
+    "h": 166
+   },
+   "pivot": {
+    "x": 2,
+    "y": 166
+   },
+   "pivotNormalise": {
+    "x": 0.027778,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/hauteurs/ht_toit_fond_g.svg",
+    "png": "png/hauteurs/ht_toit_fond_g.png",
+    "png2x": "png@2x/hauteurs/ht_toit_fond_g.png"
+   },
+   "atlas": {
+    "json": "atlas/hauteurs.json",
+    "cadre": {
+     "x": 80,
+     "y": 834,
+     "w": 72,
+     "h": 166
+    }
+   }
+  },
+  {
+   "id": "ht_toit_fond_d",
+   "nom": "Toit — croupe droite du versant",
+   "strate": "hauteurs",
+   "categorie": "toit_travee",
+   "niveau": "toit_fond",
+   "tags": [],
+   "emprise": {
+    "l": 64,
+    "h": 160,
+    "u": [
+     2,
+     5
+    ]
+   },
+   "marges": {
+    "g": 6,
+    "h": 6,
+    "d": 2,
+    "b": 0
+   },
+   "image": {
+    "l": 72,
+    "h": 166
+   },
+   "pivot": {
+    "x": 6,
+    "y": 166
+   },
+   "pivotNormalise": {
+    "x": 0.083333,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/hauteurs/ht_toit_fond_d.svg",
+    "png": "png/hauteurs/ht_toit_fond_d.png",
+    "png2x": "png@2x/hauteurs/ht_toit_fond_d.png"
+   },
+   "atlas": {
+    "json": "atlas/hauteurs.json",
+    "cadre": {
+     "x": 2,
+     "y": 834,
+     "w": 72,
+     "h": 166
+    }
+   }
+  },
+  {
+   "id": "ht_pinacle",
+   "nom": "Toit — pinacle à crochets et fleuron doré",
+   "strate": "hauteurs",
+   "categorie": "toit_pilier",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 32,
+    "h": 160,
+    "u": [
+     1,
+     5
+    ]
+   },
+   "marges": {
+    "g": 8,
+    "h": 30,
+    "d": 8,
+    "b": 0
+   },
+   "image": {
+    "l": 48,
+    "h": 190
+   },
+   "pivot": {
+    "x": 8,
+    "y": 190
+   },
+   "pivotNormalise": {
+    "x": 0.166667,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/hauteurs/ht_pinacle.svg",
+    "png": "png/hauteurs/ht_pinacle.png",
+    "png2x": "png@2x/hauteurs/ht_pinacle.png"
+   },
+   "atlas": {
+    "json": "atlas/hauteurs.json",
+    "cadre": {
+     "x": 206,
+     "y": 788,
+     "w": 48,
+     "h": 190
+    }
+   }
+  },
+  {
+   "id": "ht_sommet_fleche",
+   "nom": "Sommet — flèche ajourée à lanterne",
+   "strate": "hauteurs",
+   "categorie": "sommet",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 192,
+    "h": 448,
+    "u": [
+     6,
+     14
+    ]
+   },
+   "marges": {
+    "g": 12,
+    "h": 56,
+    "d": 12,
+    "b": 0
+   },
+   "image": {
+    "l": 216,
+    "h": 504
+   },
+   "pivot": {
+    "x": 12,
+    "y": 504
+   },
+   "pivotNormalise": {
+    "x": 0.055556,
+    "y": 1
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/hauteurs/ht_sommet_fleche.svg",
+    "png": "png/hauteurs/ht_sommet_fleche.png",
+    "png2x": "png@2x/hauteurs/ht_sommet_fleche.png",
+    "svgEmissive": "svg/hauteurs/ht_sommet_fleche_emissive.svg",
+    "pngEmissive": "png/hauteurs/ht_sommet_fleche_emissive.png",
+    "png2xEmissive": "png@2x/hauteurs/ht_sommet_fleche_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/hauteurs.json",
+    "cadre": {
+     "x": 2,
+     "y": 2,
+     "w": 216,
+     "h": 504
+    }
+   }
+  },
+  {
+   "id": "ht_gargouille",
+   "nom": "Accessoire — gargouille (accroche à gauche)",
+   "strate": "hauteurs",
+   "categorie": "accessoire",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 64,
+    "h": 48,
+    "u": [
+     2,
+     1.5
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 14,
+    "d": 10,
+    "b": 0
+   },
+   "image": {
+    "l": 74,
+    "h": 62
+   },
+   "pivot": {
+    "x": 0,
+    "y": 62
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/hauteurs/ht_gargouille.svg",
+    "png": "png/hauteurs/ht_gargouille.png",
+    "png2x": "png@2x/hauteurs/ht_gargouille.png"
+   },
+   "atlas": {
+    "json": "atlas/hauteurs.json",
+    "cadre": {
+     "x": 260,
+     "y": 914,
+     "w": 74,
+     "h": 62
+    }
+   }
+  },
+  {
+   "id": "ht_banniere",
+   "nom": "Accessoire — bannière à l'échelle d'or",
+   "strate": "hauteurs",
+   "categorie": "accessoire",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 32,
+    "h": 112,
+    "u": [
+     1,
+     3.5
+    ]
+   },
+   "marges": {
+    "g": 4,
+    "h": 0,
+    "d": 4,
+    "b": 0
+   },
+   "image": {
+    "l": 40,
+    "h": 112
+   },
+   "pivot": {
+    "x": 4,
+    "y": 112
+   },
+   "pivotNormalise": {
+    "x": 0.1,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/hauteurs/ht_banniere.svg",
+    "png": "png/hauteurs/ht_banniere.png",
+    "png2x": "png@2x/hauteurs/ht_banniere.png"
+   },
+   "atlas": {
+    "json": "atlas/hauteurs.json",
+    "cadre": {
+     "x": 398,
+     "y": 774,
+     "w": 40,
+     "h": 112
+    }
+   }
+  },
+  {
+   "id": "ht_lanterne",
+   "nom": "Accessoire — lanterne dorée à potence",
+   "strate": "hauteurs",
+   "categorie": "accessoire",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 32,
+    "h": 64,
+    "u": [
+     1,
+     2
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 6,
+    "d": 18,
+    "b": 0
+   },
+   "image": {
+    "l": 50,
+    "h": 70
+   },
+   "pivot": {
+    "x": 0,
+    "y": 70
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/hauteurs/ht_lanterne.svg",
+    "png": "png/hauteurs/ht_lanterne.png",
+    "png2x": "png@2x/hauteurs/ht_lanterne.png",
+    "svgEmissive": "svg/hauteurs/ht_lanterne_emissive.svg",
+    "pngEmissive": "png/hauteurs/ht_lanterne_emissive.png",
+    "png2xEmissive": "png@2x/hauteurs/ht_lanterne_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/hauteurs.json",
+    "cadre": {
+     "x": 444,
+     "y": 774,
+     "w": 50,
+     "h": 70
+    }
+   }
+  },
+  {
+   "id": "ht_arc_boutant",
+   "nom": "Structure — arc-boutant (culée à gauche, mur à droite)",
+   "strate": "hauteurs",
+   "categorie": "structure",
+   "niveau": null,
+   "tags": [
+    "connecteur"
+   ],
+   "emprise": {
+    "l": 192,
+    "h": 256,
+    "u": [
+     6,
+     8
+    ]
+   },
+   "marges": {
+    "g": 6,
+    "h": 60,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 198,
+    "h": 316
+   },
+   "pivot": {
+    "x": 6,
+    "y": 316
+   },
+   "pivotNormalise": {
+    "x": 0.030303,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/hauteurs/ht_arc_boutant.svg",
+    "png": "png/hauteurs/ht_arc_boutant.png",
+    "png2x": "png@2x/hauteurs/ht_arc_boutant.png"
+   },
+   "atlas": {
+    "json": "atlas/hauteurs.json",
+    "cadre": {
+     "x": 2,
+     "y": 512,
+     "w": 198,
+     "h": 316
+    }
+   }
+  },
+  {
+   "id": "st_pilier_fut",
+   "nom": "Pilier géant — fût fasciculé (tuile verticale 3×4 u)",
+   "strate": "structures",
+   "categorie": "structure",
+   "niveau": null,
+   "tags": [
+    "tuile_v"
+   ],
+   "emprise": {
+    "l": 96,
+    "h": 128,
+    "u": [
+     3,
+     4
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 96,
+    "h": 128
+   },
+   "pivot": {
+    "x": 0,
+    "y": 128
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/structures/st_pilier_fut.svg",
+    "png": "png/structures/st_pilier_fut.png",
+    "png2x": "png@2x/structures/st_pilier_fut.png"
+   },
+   "atlas": {
+    "json": "atlas/structures.json",
+    "cadre": {
+     "x": 334,
+     "y": 218,
+     "w": 96,
+     "h": 128
+    }
+   }
+  },
+  {
+   "id": "st_pilier_chapiteau",
+   "nom": "Pilier géant — chapiteau à crochets",
+   "strate": "structures",
+   "categorie": "structure",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 96,
+    "h": 64,
+    "u": [
+     3,
+     2
+    ]
+   },
+   "marges": {
+    "g": 22,
+    "h": 0,
+    "d": 22,
+    "b": 0
+   },
+   "image": {
+    "l": 140,
+    "h": 64
+   },
+   "pivot": {
+    "x": 22,
+    "y": 64
+   },
+   "pivotNormalise": {
+    "x": 0.157143,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/structures/st_pilier_chapiteau.svg",
+    "png": "png/structures/st_pilier_chapiteau.png",
+    "png2x": "png@2x/structures/st_pilier_chapiteau.png"
+   },
+   "atlas": {
+    "json": "atlas/structures.json",
+    "cadre": {
+     "x": 200,
+     "y": 82,
+     "w": 140,
+     "h": 64
+    }
+   }
+  },
+  {
+   "id": "st_pilier_base",
+   "nom": "Pilier géant — base dans les gravats",
+   "strate": "structures",
+   "categorie": "structure",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 96,
+    "h": 64,
+    "u": [
+     3,
+     2
+    ]
+   },
+   "marges": {
+    "g": 26,
+    "h": 0,
+    "d": 26,
+    "b": 0
+   },
+   "image": {
+    "l": 148,
+    "h": 64
+   },
+   "pivot": {
+    "x": 26,
+    "y": 64
+   },
+   "pivotNormalise": {
+    "x": 0.175676,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/structures/st_pilier_base.svg",
+    "png": "png/structures/st_pilier_base.png",
+    "png2x": "png@2x/structures/st_pilier_base.png"
+   },
+   "atlas": {
+    "json": "atlas/structures.json",
+    "cadre": {
+     "x": 358,
+     "y": 2,
+     "w": 148,
+     "h": 64
+    }
+   }
+  },
+  {
+   "id": "st_dalle_bourg_m",
+   "nom": "Dalle du Bourg — tronçon (tuile horizontale 2×2 u)",
+   "strate": "structures",
+   "categorie": "structure",
+   "niveau": null,
+   "tags": [
+    "tuile_h"
+   ],
+   "emprise": {
+    "l": 64,
+    "h": 64,
+    "u": [
+     2,
+     2
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 64,
+    "h": 64
+   },
+   "pivot": {
+    "x": 0,
+    "y": 64
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/structures/st_dalle_bourg_m.svg",
+    "png": "png/structures/st_dalle_bourg_m.png",
+    "png2x": "png@2x/structures/st_dalle_bourg_m.png"
+   },
+   "atlas": {
+    "json": "atlas/structures.json",
+    "cadre": {
+     "x": 82,
+     "y": 352,
+     "w": 64,
+     "h": 64
+    }
+   }
+  },
+  {
+   "id": "st_dalle_bourg_g",
+   "nom": "Dalle du Bourg — about gauche en ruine",
+   "strate": "structures",
+   "categorie": "structure",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 64,
+    "h": 64,
+    "u": [
+     2,
+     2
+    ]
+   },
+   "marges": {
+    "g": 10,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 74,
+    "h": 64
+   },
+   "pivot": {
+    "x": 10,
+    "y": 64
+   },
+   "pivotNormalise": {
+    "x": 0.135135,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/structures/st_dalle_bourg_g.svg",
+    "png": "png/structures/st_dalle_bourg_g.png",
+    "png2x": "png@2x/structures/st_dalle_bourg_g.png"
+   },
+   "atlas": {
+    "json": "atlas/structures.json",
+    "cadre": {
+     "x": 2,
+     "y": 422,
+     "w": 74,
+     "h": 64
+    }
+   }
+  },
+  {
+   "id": "st_dalle_bourg_d",
+   "nom": "Dalle du Bourg — about droit en ruine",
+   "strate": "structures",
+   "categorie": "structure",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 64,
+    "h": 64,
+    "u": [
+     2,
+     2
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 10,
+    "b": 0
+   },
+   "image": {
+    "l": 74,
+    "h": 64
+   },
+   "pivot": {
+    "x": 0,
+    "y": 64
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/structures/st_dalle_bourg_d.svg",
+    "png": "png/structures/st_dalle_bourg_d.png",
+    "png2x": "png@2x/structures/st_dalle_bourg_d.png"
+   },
+   "atlas": {
+    "json": "atlas/structures.json",
+    "cadre": {
+     "x": 2,
+     "y": 352,
+     "w": 74,
+     "h": 64
+    }
+   }
+  },
+  {
+   "id": "st_dalle_hauteurs_m",
+   "nom": "Dalle des Hauteurs — tronçon (tuile horizontale 2×2 u)",
+   "strate": "structures",
+   "categorie": "structure",
+   "niveau": null,
+   "tags": [
+    "tuile_h"
+   ],
+   "emprise": {
+    "l": 64,
+    "h": 64,
+    "u": [
+     2,
+     2
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 64,
+    "h": 64
+   },
+   "pivot": {
+    "x": 0,
+    "y": 64
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/structures/st_dalle_hauteurs_m.svg",
+    "png": "png/structures/st_dalle_hauteurs_m.png",
+    "png2x": "png@2x/structures/st_dalle_hauteurs_m.png"
+   },
+   "atlas": {
+    "json": "atlas/structures.json",
+    "cadre": {
+     "x": 82,
+     "y": 422,
+     "w": 64,
+     "h": 64
+    }
+   }
+  },
+  {
+   "id": "st_dalle_hauteurs_g",
+   "nom": "Dalle des Hauteurs — angle gauche à cul-de-lampe",
+   "strate": "structures",
+   "categorie": "structure",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 64,
+    "h": 64,
+    "u": [
+     2,
+     2
+    ]
+   },
+   "marges": {
+    "g": 8,
+    "h": 0,
+    "d": 0,
+    "b": 54
+   },
+   "image": {
+    "l": 72,
+    "h": 118
+   },
+   "pivot": {
+    "x": 8,
+    "y": 64
+   },
+   "pivotNormalise": {
+    "x": 0.111111,
+    "y": 0.542373
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/structures/st_dalle_hauteurs_g.svg",
+    "png": "png/structures/st_dalle_hauteurs_g.png",
+    "png2x": "png@2x/structures/st_dalle_hauteurs_g.png"
+   },
+   "atlas": {
+    "json": "atlas/structures.json",
+    "cadre": {
+     "x": 436,
+     "y": 342,
+     "w": 72,
+     "h": 118
+    }
+   }
+  },
+  {
+   "id": "st_dalle_hauteurs_d",
+   "nom": "Dalle des Hauteurs — angle droit à cul-de-lampe",
+   "strate": "structures",
+   "categorie": "structure",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 64,
+    "h": 64,
+    "u": [
+     2,
+     2
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 8,
+    "b": 54
+   },
+   "image": {
+    "l": 72,
+    "h": 118
+   },
+   "pivot": {
+    "x": 0,
+    "y": 64
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 0.542373
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/structures/st_dalle_hauteurs_d.svg",
+    "png": "png/structures/st_dalle_hauteurs_d.png",
+    "png2x": "png@2x/structures/st_dalle_hauteurs_d.png"
+   },
+   "atlas": {
+    "json": "atlas/structures.json",
+    "cadre": {
+     "x": 436,
+     "y": 218,
+     "w": 72,
+     "h": 118
+    }
+   }
+  },
+  {
+   "id": "st_chaine",
+   "nom": "Chaîne de levage (tuile verticale 1×1 u)",
+   "strate": "structures",
+   "categorie": "structure",
+   "niveau": null,
+   "tags": [
+    "tuile_v"
+   ],
+   "emprise": {
+    "l": 32,
+    "h": 32,
+    "u": [
+     1,
+     1
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 32,
+    "h": 32
+   },
+   "pivot": {
+    "x": 0,
+    "y": 32
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/structures/st_chaine.svg",
+    "png": "png/structures/st_chaine.png",
+    "png2x": "png@2x/structures/st_chaine.png"
+   },
+   "atlas": {
+    "json": "atlas/structures.json",
+    "cadre": {
+     "x": 152,
+     "y": 222,
+     "w": 32,
+     "h": 32
+    }
+   }
+  },
+  {
+   "id": "st_poulie",
+   "nom": "Chevalement à poulie — enjambe un puits de 4 u (cage en x 48, contrepoids en x 112)",
+   "strate": "structures",
+   "categorie": "structure",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 128,
+    "h": 64,
+    "u": [
+     4,
+     2
+    ]
+   },
+   "marges": {
+    "g": 12,
+    "h": 10,
+    "d": 12,
+    "b": 0
+   },
+   "image": {
+    "l": 152,
+    "h": 74
+   },
+   "pivot": {
+    "x": 12,
+    "y": 74
+   },
+   "pivotNormalise": {
+    "x": 0.078947,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/structures/st_poulie.svg",
+    "png": "png/structures/st_poulie.png",
+    "png2x": "png@2x/structures/st_poulie.png"
+   },
+   "atlas": {
+    "json": "atlas/structures.json",
+    "cadre": {
+     "x": 200,
+     "y": 2,
+     "w": 152,
+     "h": 74
+    }
+   }
+  },
+  {
+   "id": "st_ascenseur",
+   "nom": "Cage d'ascenseur des nantis",
+   "strate": "structures",
+   "categorie": "structure",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 96,
+    "h": 128,
+    "u": [
+     3,
+     4
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 12,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 96,
+    "h": 140
+   },
+   "pivot": {
+    "x": 0,
+    "y": 140
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/structures/st_ascenseur.svg",
+    "png": "png/structures/st_ascenseur.png",
+    "png2x": "png@2x/structures/st_ascenseur.png",
+    "svgEmissive": "svg/structures/st_ascenseur_emissive.svg",
+    "pngEmissive": "png/structures/st_ascenseur_emissive.png",
+    "png2xEmissive": "png@2x/structures/st_ascenseur_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/structures.json",
+    "cadre": {
+     "x": 358,
+     "y": 72,
+     "w": 96,
+     "h": 140
+    }
+   }
+  },
+  {
+   "id": "st_contrepoids",
+   "nom": "Contrepoids de l'ascenseur",
+   "strate": "structures",
+   "categorie": "structure",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 32,
+    "h": 48,
+    "u": [
+     1,
+     1.5
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 32,
+    "h": 48
+   },
+   "pivot": {
+    "x": 0,
+    "y": 48
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/structures/st_contrepoids.svg",
+    "png": "png/structures/st_contrepoids.png",
+    "png2x": "png@2x/structures/st_contrepoids.png"
+   },
+   "atlas": {
+    "json": "atlas/structures.json",
+    "cadre": {
+     "x": 460,
+     "y": 162,
+     "w": 32,
+     "h": 48
+    }
+   }
+  },
+  {
+   "id": "st_conduit",
+   "nom": "Conduit d'évacuation (tuile verticale 1×1 u)",
+   "strate": "structures",
+   "categorie": "structure",
+   "niveau": null,
+   "tags": [
+    "tuile_v"
+   ],
+   "emprise": {
+    "l": 32,
+    "h": 32,
+    "u": [
+     1,
+     1
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 32,
+    "h": 32
+   },
+   "pivot": {
+    "x": 0,
+    "y": 32
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/structures/st_conduit.svg",
+    "png": "png/structures/st_conduit.png",
+    "png2x": "png@2x/structures/st_conduit.png"
+   },
+   "atlas": {
+    "json": "atlas/structures.json",
+    "cadre": {
+     "x": 152,
+     "y": 260,
+     "w": 32,
+     "h": 32
+    }
+   }
+  },
+  {
+   "id": "st_conduit_sortie",
+   "nom": "Conduit — déversoir sur les Bas-Fonds",
+   "strate": "structures",
+   "categorie": "structure",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 32,
+    "h": 64,
+    "u": [
+     1,
+     2
+    ]
+   },
+   "marges": {
+    "g": 6,
+    "h": 0,
+    "d": 10,
+    "b": 20
+   },
+   "image": {
+    "l": 48,
+    "h": 84
+   },
+   "pivot": {
+    "x": 6,
+    "y": 64
+   },
+   "pivotNormalise": {
+    "x": 0.125,
+    "y": 0.761905
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/structures/st_conduit_sortie.svg",
+    "png": "png/structures/st_conduit_sortie.png",
+    "png2x": "png@2x/structures/st_conduit_sortie.png"
+   },
+   "atlas": {
+    "json": "atlas/structures.json",
+    "cadre": {
+     "x": 460,
+     "y": 72,
+     "w": 48,
+     "h": 84
+    }
+   }
+  },
+  {
+   "id": "st_herse",
+   "nom": "Herse de contrôle entre strates",
+   "strate": "structures",
+   "categorie": "structure",
+   "niveau": null,
+   "tags": [],
+   "emprise": {
+    "l": 192,
+    "h": 192,
+    "u": [
+     6,
+     6
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 22,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 192,
+    "h": 214
+   },
+   "pivot": {
+    "x": 0,
+    "y": 214
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": true,
+   "fichiers": {
+    "svg": "svg/structures/st_herse.svg",
+    "png": "png/structures/st_herse.png",
+    "png2x": "png@2x/structures/st_herse.png",
+    "svgEmissive": "svg/structures/st_herse_emissive.svg",
+    "pngEmissive": "png/structures/st_herse_emissive.png",
+    "png2xEmissive": "png@2x/structures/st_herse_emissive.png"
+   },
+   "atlas": {
+    "json": "atlas/structures.json",
+    "cadre": {
+     "x": 2,
+     "y": 2,
+     "w": 192,
+     "h": 214
+    }
+   }
+  },
+  {
+   "id": "st_escalier",
+   "nom": "Escalier de pierre (montée vers la droite, 4×4 u)",
+   "strate": "structures",
+   "categorie": "structure",
+   "niveau": null,
+   "tags": [
+    "plateforme_pente"
+   ],
+   "emprise": {
+    "l": 128,
+    "h": 128,
+    "u": [
+     4,
+     4
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 128,
+    "h": 128
+   },
+   "pivot": {
+    "x": 0,
+    "y": 128
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/structures/st_escalier.svg",
+    "png": "png/structures/st_escalier.png",
+    "png2x": "png@2x/structures/st_escalier.png"
+   },
+   "atlas": {
+    "json": "atlas/structures.json",
+    "cadre": {
+     "x": 200,
+     "y": 152,
+     "w": 128,
+     "h": 128
+    }
+   }
+  },
+  {
+   "id": "st_soubassement",
+   "nom": "Soubassement de quai (tuile horizontale 4×2 u) — surélève escaliers et plateformes",
+   "strate": "structures",
+   "categorie": "structure",
+   "niveau": null,
+   "tags": [
+    "tuile_h",
+    "plateforme"
+   ],
+   "emprise": {
+    "l": 128,
+    "h": 64,
+    "u": [
+     4,
+     2
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 128,
+    "h": 64
+   },
+   "pivot": {
+    "x": 0,
+    "y": 64
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/structures/st_soubassement.svg",
+    "png": "png/structures/st_soubassement.png",
+    "png2x": "png@2x/structures/st_soubassement.png"
+   },
+   "atlas": {
+    "json": "atlas/structures.json",
+    "cadre": {
+     "x": 2,
+     "y": 222,
+     "w": 128,
+     "h": 64
+    }
+   }
+  },
+  {
+   "id": "st_passerelle_planches",
+   "nom": "Passerelle de planches et cordes (tuile horizontale 2 u)",
+   "strate": "structures",
+   "categorie": "structure",
+   "niveau": null,
+   "tags": [
+    "tuile_h",
+    "plateforme"
+   ],
+   "emprise": {
+    "l": 64,
+    "h": 40,
+    "u": [
+     2,
+     1.25
+    ]
+   },
+   "marges": {
+    "g": 0,
+    "h": 0,
+    "d": 0,
+    "b": 0
+   },
+   "image": {
+    "l": 64,
+    "h": 40
+   },
+   "pivot": {
+    "x": 0,
+    "y": 40
+   },
+   "pivotNormalise": {
+    "x": 0,
+    "y": 1
+   },
+   "emissive": false,
+   "fichiers": {
+    "svg": "svg/structures/st_passerelle_planches.svg",
+    "png": "png/structures/st_passerelle_planches.png",
+    "png2x": "png@2x/structures/st_passerelle_planches.png"
+   },
+   "atlas": {
+    "json": "atlas/structures.json",
+    "cadre": {
+     "x": 152,
+     "y": 466,
+     "w": 64,
+     "h": 40
+    }
+   }
+  }
+ ],
+ "atlas": [
+  {
+   "strate": "bas_fonds",
+   "echelle": 1,
+   "image": "atlas/bas_fonds.png",
+   "emissive": "atlas/bas_fonds_emissive.png",
+   "json": "atlas/bas_fonds.json",
+   "taille": {
+    "w": 1024,
+    "h": 512
+   }
+  },
+  {
+   "strate": "bourg",
+   "echelle": 1,
+   "image": "atlas/bourg.png",
+   "emissive": "atlas/bourg_emissive.png",
+   "json": "atlas/bourg.json",
+   "taille": {
+    "w": 1024,
+    "h": 512
+   }
+  },
+  {
+   "strate": "hauteurs",
+   "echelle": 1,
+   "image": "atlas/hauteurs.png",
+   "emissive": "atlas/hauteurs_emissive.png",
+   "json": "atlas/hauteurs.json",
+   "taille": {
+    "w": 1024,
+    "h": 1024
+   }
+  },
+  {
+   "strate": "structures",
+   "echelle": 1,
+   "image": "atlas/structures.png",
+   "emissive": "atlas/structures_emissive.png",
+   "json": "atlas/structures.json",
+   "taille": {
+    "w": 512,
+    "h": 512
+   }
+  },
+  {
+   "strate": "bas_fonds",
+   "echelle": 2,
+   "image": "atlas@2x/bas_fonds.png",
+   "emissive": "atlas@2x/bas_fonds_emissive.png",
+   "json": "atlas@2x/bas_fonds.json",
+   "taille": {
+    "w": 2048,
+    "h": 1024
+   }
+  },
+  {
+   "strate": "bourg",
+   "echelle": 2,
+   "image": "atlas@2x/bourg.png",
+   "emissive": "atlas@2x/bourg_emissive.png",
+   "json": "atlas@2x/bourg.json",
+   "taille": {
+    "w": 2048,
+    "h": 1024
+   }
+  },
+  {
+   "strate": "hauteurs",
+   "echelle": 2,
+   "image": "atlas@2x/hauteurs.png",
+   "emissive": "atlas@2x/hauteurs_emissive.png",
+   "json": "atlas@2x/hauteurs.json",
+   "taille": {
+    "w": 2048,
+    "h": 2048
+   }
+  },
+  {
+   "strate": "structures",
+   "echelle": 2,
+   "image": "atlas@2x/structures.png",
+   "emissive": "atlas@2x/structures_emissive.png",
+   "json": "atlas@2x/structures.json",
+   "taille": {
+    "w": 1024,
+    "h": 1024
+   }
+  }
+ ]
+}

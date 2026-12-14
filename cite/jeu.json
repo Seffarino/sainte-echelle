@@ -1,0 +1,2693 @@
+{
+ "unites": "px @1x, origine en haut à gauche, y vers le bas",
+ "taille": {
+  "l": 5120,
+  "h": 3136
+ },
+ "niveaux": {
+  "dalleHauteurs": 1280,
+  "dalleBourg": 2112,
+  "solBasFonds": 2944
+ },
+ "depart": {
+  "x": 360,
+  "y": 2944,
+  "note": "Bas-Fonds, à gauche"
+ },
+ "arrivee": {
+  "x": 2320,
+  "y": 1216,
+  "note": "portail de la cathédrale"
+ },
+ "solides": [
+  {
+   "nom": "sol",
+   "x": 0,
+   "y": 2944,
+   "l": 5120,
+   "h": 192
+  },
+  {
+   "nom": "dalle_bourg",
+   "x": 192,
+   "y": 2112,
+   "l": 4736,
+   "h": 64
+  },
+  {
+   "nom": "dalle_hauteurs_1",
+   "x": 640,
+   "y": 1280,
+   "l": 384,
+   "h": 64
+  },
+  {
+   "nom": "dalle_hauteurs_2",
+   "x": 1152,
+   "y": 1280,
+   "l": 2496,
+   "h": 64
+  },
+  {
+   "nom": "dalle_hauteurs_3",
+   "x": 3776,
+   "y": 1280,
+   "l": 704,
+   "h": 64
+  },
+  {
+   "nom": "soubassement_1",
+   "x": 64,
+   "y": 2880,
+   "l": 128,
+   "h": 64
+  },
+  {
+   "nom": "soubassement_2",
+   "x": 4928,
+   "y": 2880,
+   "l": 128,
+   "h": 64
+  }
+ ],
+ "pentes": [
+  {
+   "nom": "volee_1",
+   "x0": 192,
+   "y0": 2880,
+   "x1": 64,
+   "y1": 2752,
+   "traversable": "par_dessous"
+  },
+  {
+   "nom": "volee_2",
+   "x0": 64,
+   "y0": 2752,
+   "x1": 192,
+   "y1": 2624,
+   "traversable": "par_dessous"
+  },
+  {
+   "nom": "volee_3",
+   "x0": 192,
+   "y0": 2624,
+   "x1": 64,
+   "y1": 2496,
+   "traversable": "par_dessous"
+  },
+  {
+   "nom": "volee_4",
+   "x0": 64,
+   "y0": 2496,
+   "x1": 192,
+   "y1": 2368,
+   "traversable": "par_dessous"
+  },
+  {
+   "nom": "volee_5",
+   "x0": 192,
+   "y0": 2368,
+   "x1": 64,
+   "y1": 2240,
+   "traversable": "par_dessous"
+  },
+  {
+   "nom": "volee_6",
+   "x0": 64,
+   "y0": 2240,
+   "x1": 192,
+   "y1": 2112,
+   "traversable": "par_dessous"
+  },
+  {
+   "nom": "volee_7",
+   "x0": 4928,
+   "y0": 2880,
+   "x1": 5056,
+   "y1": 2752,
+   "traversable": "par_dessous"
+  },
+  {
+   "nom": "volee_8",
+   "x0": 5056,
+   "y0": 2752,
+   "x1": 4928,
+   "y1": 2624,
+   "traversable": "par_dessous"
+  },
+  {
+   "nom": "volee_9",
+   "x0": 4928,
+   "y0": 2624,
+   "x1": 5056,
+   "y1": 2496,
+   "traversable": "par_dessous"
+  },
+  {
+   "nom": "volee_10",
+   "x0": 5056,
+   "y0": 2496,
+   "x1": 4928,
+   "y1": 2368,
+   "traversable": "par_dessous"
+  },
+  {
+   "nom": "volee_11",
+   "x0": 4928,
+   "y0": 2368,
+   "x1": 5056,
+   "y1": 2240,
+   "traversable": "par_dessous"
+  },
+  {
+   "nom": "volee_12",
+   "x0": 5056,
+   "y0": 2240,
+   "x1": 4928,
+   "y1": 2112,
+   "traversable": "par_dessous"
+  }
+ ],
+ "plateformes": [
+  {
+   "nom": "passerelle_1",
+   "x0": 3740,
+   "x1": 3868,
+   "y": 2586,
+   "traversable": "par_dessous"
+  },
+  {
+   "nom": "passerelle_2",
+   "x0": 3980,
+   "x1": 4236,
+   "y": 2586,
+   "traversable": "par_dessous"
+  }
+ ],
+ "ascenseurs": [
+  {
+   "nom": "ascenseur_1",
+   "puits": {
+    "x": 1024,
+    "l": 128,
+    "y": 1280,
+    "h": 832
+   },
+   "arrets": {
+    "haut": 1280,
+    "bas": 2112
+   },
+   "cabine": {
+    "x": 1024,
+    "y": 1408,
+    "l": 96,
+    "h": 128
+   },
+   "contrepoids": {
+    "x": 1120,
+    "y": 1920
+   },
+   "note": "la cabine monte du Bourg (arrêt bas) aux Hauteurs (arrêt haut) ; seul passage entre ces deux strates"
+  },
+  {
+   "nom": "ascenseur_2",
+   "puits": {
+    "x": 3648,
+    "l": 128,
+    "y": 1280,
+    "h": 832
+   },
+   "arrets": {
+    "haut": 1280,
+    "bas": 2112
+   },
+   "cabine": {
+    "x": 3648,
+    "y": 1664,
+    "l": 96,
+    "h": 128
+   },
+   "contrepoids": {
+    "x": 3744,
+    "y": 1920
+   },
+   "note": "la cabine monte du Bourg (arrêt bas) aux Hauteurs (arrêt haut) ; seul passage entre ces deux strates"
+  }
+ ],
+ "herses": [
+  {
+   "nom": "herse_1",
+   "x": 192,
+   "y": 1920,
+   "l": 192,
+   "h": 192,
+   "note": "contrôle entre les Bas-Fonds (escalier) et le Bourg"
+  },
+  {
+   "nom": "herse_2",
+   "x": 4736,
+   "y": 1920,
+   "l": 192,
+   "h": 192,
+   "note": "contrôle entre les Bas-Fonds (escalier) et le Bourg"
+  }
+ ],
+ "portes": [
+  {
+   "type": "porte",
+   "piece": "bf_travee_porte",
+   "x": 684,
+   "y": 2848,
+   "strate": "bas_fonds",
+   "batiment": "parvis_bf_588",
+   "etage": 0
+  },
+  {
+   "type": "porte",
+   "piece": "bf_travee_porte",
+   "x": 1244,
+   "y": 2848,
+   "strate": "bas_fonds",
+   "batiment": "parvis_bf_988",
+   "etage": 0
+  },
+  {
+   "type": "porte",
+   "piece": "bf_travee_porte",
+   "x": 1084,
+   "y": 2720,
+   "strate": "bas_fonds",
+   "batiment": "parvis_bf_988",
+   "etage": 1
+  },
+  {
+   "type": "porte",
+   "piece": "bf_travee_porte",
+   "x": 1244,
+   "y": 2720,
+   "strate": "bas_fonds",
+   "batiment": "parvis_bf_988",
+   "etage": 1
+  },
+  {
+   "type": "porte",
+   "piece": "bf_travee_porte",
+   "x": 1452,
+   "y": 2848,
+   "strate": "bas_fonds",
+   "batiment": "parvis_bf_1356",
+   "etage": 0
+  },
+  {
+   "type": "porte",
+   "piece": "bf_travee_porte",
+   "x": 1452,
+   "y": 2720,
+   "strate": "bas_fonds",
+   "batiment": "parvis_bf_1356",
+   "etage": 1
+  },
+  {
+   "type": "porte",
+   "piece": "bf_travee_porte",
+   "x": 1836,
+   "y": 2848,
+   "strate": "bas_fonds",
+   "batiment": "parvis_bf_1740",
+   "etage": 0
+  },
+  {
+   "type": "porte",
+   "piece": "bf_travee_porte",
+   "x": 2540,
+   "y": 2848,
+   "strate": "bas_fonds",
+   "batiment": "parvis_bf_2284",
+   "etage": 0
+  },
+  {
+   "type": "porte",
+   "piece": "bf_travee_porte",
+   "x": 2988,
+   "y": 2848,
+   "strate": "bas_fonds",
+   "batiment": "parvis_bf_2892",
+   "etage": 0
+  },
+  {
+   "type": "porte",
+   "piece": "bf_travee_porte",
+   "x": 3900,
+   "y": 2848,
+   "strate": "bas_fonds",
+   "batiment": "parvis_bf_3804",
+   "etage": 0
+  },
+  {
+   "type": "porte",
+   "piece": "bf_travee_porte",
+   "x": 3900,
+   "y": 2720,
+   "strate": "bas_fonds",
+   "batiment": "parvis_bf_3804",
+   "etage": 1
+  },
+  {
+   "type": "porte",
+   "piece": "bf_travee_porte",
+   "x": 4476,
+   "y": 2592,
+   "strate": "bas_fonds",
+   "batiment": "parvis_bf_4220",
+   "etage": 2
+  },
+  {
+   "type": "porte",
+   "piece": "bo_rdc_porte",
+   "x": 508,
+   "y": 2080,
+   "strate": "bourg",
+   "batiment": "parvis_bo_412",
+   "etage": 0
+  },
+  {
+   "type": "forge",
+   "piece": "bo_rdc_forge",
+   "x": 876,
+   "y": 2080,
+   "strate": "bourg",
+   "batiment": "parvis_bo_780",
+   "etage": 0
+  },
+  {
+   "type": "echoppe",
+   "piece": "bo_rdc_echoppe",
+   "x": 1372,
+   "y": 2080,
+   "strate": "bourg",
+   "batiment": "parvis_bo_1276",
+   "etage": 0
+  },
+  {
+   "type": "porte",
+   "piece": "bo_rdc_porte",
+   "x": 1532,
+   "y": 2080,
+   "strate": "bourg",
+   "batiment": "parvis_bo_1276",
+   "etage": 0
+  },
+  {
+   "type": "porte",
+   "piece": "bo_rdc_porte",
+   "x": 1724,
+   "y": 2080,
+   "strate": "bourg",
+   "batiment": "parvis_bo_1628",
+   "etage": 0
+  },
+  {
+   "type": "porte",
+   "piece": "bo_rdc_porte",
+   "x": 2092,
+   "y": 2080,
+   "strate": "bourg",
+   "batiment": "parvis_bo_1996",
+   "etage": 0
+  },
+  {
+   "type": "porte",
+   "piece": "bo_rdc_porte",
+   "x": 2284,
+   "y": 2080,
+   "strate": "bourg",
+   "batiment": "parvis_bo_2188",
+   "etage": 0
+  },
+  {
+   "type": "echoppe",
+   "piece": "bo_rdc_echoppe",
+   "x": 2444,
+   "y": 2080,
+   "strate": "bourg",
+   "batiment": "parvis_bo_2188",
+   "etage": 0
+  },
+  {
+   "type": "porte",
+   "piece": "bo_rdc_porte",
+   "x": 2812,
+   "y": 2080,
+   "strate": "bourg",
+   "batiment": "parvis_bo_2716",
+   "etage": 0
+  },
+  {
+   "type": "echoppe",
+   "piece": "bo_rdc_echoppe",
+   "x": 3004,
+   "y": 2080,
+   "strate": "bourg",
+   "batiment": "parvis_bo_2908",
+   "etage": 0
+  },
+  {
+   "type": "porte",
+   "piece": "bo_rdc_porte",
+   "x": 3164,
+   "y": 2080,
+   "strate": "bourg",
+   "batiment": "parvis_bo_2908",
+   "etage": 0
+  },
+  {
+   "type": "porte",
+   "piece": "bo_rdc_porte",
+   "x": 3484,
+   "y": 2080,
+   "strate": "bourg",
+   "batiment": "parvis_bo_3388",
+   "etage": 0
+  },
+  {
+   "type": "echoppe",
+   "piece": "bo_rdc_echoppe",
+   "x": 3996,
+   "y": 2080,
+   "strate": "bourg",
+   "batiment": "parvis_bo_3900",
+   "etage": 0
+  },
+  {
+   "type": "echoppe",
+   "piece": "bo_rdc_echoppe",
+   "x": 4188,
+   "y": 2080,
+   "strate": "bourg",
+   "batiment": "parvis_bo_4092",
+   "etage": 0
+  },
+  {
+   "type": "porte",
+   "piece": "bo_rdc_porte",
+   "x": 4604,
+   "y": 2080,
+   "strate": "bourg",
+   "batiment": "parvis_bo_4508",
+   "etage": 0
+  },
+  {
+   "type": "portail",
+   "piece": "ht_rdc_portail",
+   "x": 1440,
+   "y": 1216,
+   "strate": "hauteurs",
+   "batiment": "parvis_ht_pal_1184",
+   "etage": 0
+  },
+  {
+   "type": "portail",
+   "piece": "ht_rdc_portail",
+   "x": 2320,
+   "y": 1216,
+   "strate": "hauteurs",
+   "batiment": "parvis_ht_cathedrale",
+   "etage": 0
+  },
+  {
+   "type": "portail",
+   "piece": "ht_rdc_portail",
+   "x": 2480,
+   "y": 1216,
+   "strate": "hauteurs",
+   "batiment": "parvis_ht_cathedrale",
+   "etage": 0
+  },
+  {
+   "type": "portail",
+   "piece": "ht_rdc_portail",
+   "x": 3088,
+   "y": 1216,
+   "strate": "hauteurs",
+   "batiment": "parvis_ht_pal_2992",
+   "etage": 0
+  }
+ ],
+ "zones": [
+  {
+   "nom": "hauteurs",
+   "x": 0,
+   "y": 0,
+   "l": 5120,
+   "h": 1344
+  },
+  {
+   "nom": "bourg",
+   "x": 0,
+   "y": 1344,
+   "l": 5120,
+   "h": 832
+  },
+  {
+   "nom": "bas_fonds",
+   "x": 0,
+   "y": 2176,
+   "l": 5120,
+   "h": 960
+  }
+ ],
+ "batiments": [
+  {
+   "nom": "parvis_bf_380",
+   "strate": "bas_fonds",
+   "x": 380,
+   "x1": 572,
+   "sol": 2944,
+   "haut": 2720,
+   "travees": 1,
+   "etages": 1
+  },
+  {
+   "nom": "parvis_bf_588",
+   "strate": "bas_fonds",
+   "x": 588,
+   "x1": 780,
+   "sol": 2944,
+   "haut": 2464,
+   "travees": 1,
+   "etages": 3
+  },
+  {
+   "nom": "parvis_bf_988",
+   "strate": "bas_fonds",
+   "x": 988,
+   "x1": 1340,
+   "sol": 2944,
+   "haut": 2592,
+   "travees": 2,
+   "etages": 2
+  },
+  {
+   "nom": "parvis_bf_1356",
+   "strate": "bas_fonds",
+   "x": 1356,
+   "x1": 1548,
+   "sol": 2944,
+   "haut": 2464,
+   "travees": 1,
+   "etages": 3
+  },
+  {
+   "nom": "parvis_bf_1740",
+   "strate": "bas_fonds",
+   "x": 1740,
+   "x1": 2092,
+   "sol": 2944,
+   "haut": 2592,
+   "travees": 2,
+   "etages": 2
+  },
+  {
+   "nom": "parvis_bf_2284",
+   "strate": "bas_fonds",
+   "x": 2284,
+   "x1": 2636,
+   "sol": 2944,
+   "haut": 2464,
+   "travees": 2,
+   "etages": 3
+  },
+  {
+   "nom": "parvis_bf_2892",
+   "strate": "bas_fonds",
+   "x": 2892,
+   "x1": 3084,
+   "sol": 2944,
+   "haut": 2592,
+   "travees": 1,
+   "etages": 2
+  },
+  {
+   "nom": "parvis_bf_3148",
+   "strate": "bas_fonds",
+   "x": 3148,
+   "x1": 3340,
+   "sol": 2944,
+   "haut": 2592,
+   "travees": 1,
+   "etages": 2
+  },
+  {
+   "nom": "parvis_bf_3564",
+   "strate": "bas_fonds",
+   "x": 3564,
+   "x1": 3756,
+   "sol": 2944,
+   "haut": 2464,
+   "travees": 1,
+   "etages": 3
+  },
+  {
+   "nom": "parvis_bf_3804",
+   "strate": "bas_fonds",
+   "x": 3804,
+   "x1": 3996,
+   "sol": 2944,
+   "haut": 2464,
+   "travees": 1,
+   "etages": 3
+  },
+  {
+   "nom": "parvis_bf_4220",
+   "strate": "bas_fonds",
+   "x": 4220,
+   "x1": 4572,
+   "sol": 2944,
+   "haut": 2464,
+   "travees": 2,
+   "etages": 3
+  },
+  {
+   "nom": "parvis_bo_412",
+   "strate": "bourg",
+   "x": 412,
+   "x1": 604,
+   "sol": 2112,
+   "haut": 1760,
+   "travees": 1,
+   "etages": 2
+  },
+  {
+   "nom": "parvis_bo_780",
+   "strate": "bourg",
+   "x": 780,
+   "x1": 972,
+   "sol": 2112,
+   "haut": 1760,
+   "travees": 1,
+   "etages": 2
+  },
+  {
+   "nom": "parvis_bo_1276",
+   "strate": "bourg",
+   "x": 1276,
+   "x1": 1628,
+   "sol": 2112,
+   "haut": 1600,
+   "travees": 2,
+   "etages": 3
+  },
+  {
+   "nom": "parvis_bo_1628",
+   "strate": "bourg",
+   "x": 1628,
+   "x1": 1820,
+   "sol": 2112,
+   "haut": 1600,
+   "travees": 1,
+   "etages": 3
+  },
+  {
+   "nom": "parvis_bo_1996",
+   "strate": "bourg",
+   "x": 1996,
+   "x1": 2188,
+   "sol": 2112,
+   "haut": 1760,
+   "travees": 1,
+   "etages": 2
+  },
+  {
+   "nom": "parvis_bo_2188",
+   "strate": "bourg",
+   "x": 2188,
+   "x1": 2540,
+   "sol": 2112,
+   "haut": 1760,
+   "travees": 2,
+   "etages": 2
+  },
+  {
+   "nom": "parvis_bo_2716",
+   "strate": "bourg",
+   "x": 2716,
+   "x1": 2908,
+   "sol": 2112,
+   "haut": 1600,
+   "travees": 1,
+   "etages": 3
+  },
+  {
+   "nom": "parvis_bo_2908",
+   "strate": "bourg",
+   "x": 2908,
+   "x1": 3260,
+   "sol": 2112,
+   "haut": 1600,
+   "travees": 2,
+   "etages": 3
+  },
+  {
+   "nom": "parvis_bo_3388",
+   "strate": "bourg",
+   "x": 3388,
+   "x1": 3580,
+   "sol": 2112,
+   "haut": 1760,
+   "travees": 1,
+   "etages": 2
+  },
+  {
+   "nom": "parvis_bo_3900",
+   "strate": "bourg",
+   "x": 3900,
+   "x1": 4092,
+   "sol": 2112,
+   "haut": 1920,
+   "travees": 1,
+   "etages": 1
+  },
+  {
+   "nom": "parvis_bo_4092",
+   "strate": "bourg",
+   "x": 4092,
+   "x1": 4284,
+   "sol": 2112,
+   "haut": 1600,
+   "travees": 1,
+   "etages": 3
+  },
+  {
+   "nom": "parvis_bo_4508",
+   "strate": "bourg",
+   "x": 4508,
+   "x1": 4700,
+   "sol": 2112,
+   "haut": 1760,
+   "travees": 1,
+   "etages": 2
+  },
+  {
+   "nom": "parvis_ht_beffroi_656",
+   "strate": "hauteurs",
+   "x": 656,
+   "x1": 848,
+   "sol": 1280,
+   "haut": 448,
+   "travees": 1,
+   "etages": 3
+  },
+  {
+   "nom": "parvis_ht_pal_1184",
+   "strate": "hauteurs",
+   "x": 1184,
+   "x1": 1536,
+   "sol": 1280,
+   "haut": 704,
+   "travees": 2,
+   "etages": 2
+  },
+  {
+   "nom": "parvis_ht_hotel_1600",
+   "strate": "hauteurs",
+   "x": 1600,
+   "x1": 1792,
+   "sol": 1280,
+   "haut": 704,
+   "travees": 1,
+   "etages": 2
+  },
+  {
+   "nom": "parvis_ht_tour_nord",
+   "strate": "hauteurs",
+   "x": 1840,
+   "x1": 2032,
+   "sol": 1280,
+   "haut": 704,
+   "travees": 1,
+   "etages": 2
+  },
+  {
+   "nom": "parvis_ht_cathedrale",
+   "strate": "hauteurs",
+   "x": 2224,
+   "x1": 2576,
+   "sol": 1280,
+   "haut": 704,
+   "travees": 2,
+   "etages": 2
+  },
+  {
+   "nom": "parvis_ht_tour_sud",
+   "strate": "hauteurs",
+   "x": 2768,
+   "x1": 2960,
+   "sol": 1280,
+   "haut": 704,
+   "travees": 1,
+   "etages": 2
+  },
+  {
+   "nom": "parvis_ht_pal_2992",
+   "strate": "hauteurs",
+   "x": 2992,
+   "x1": 3344,
+   "sol": 1280,
+   "haut": 704,
+   "travees": 2,
+   "etages": 2
+  },
+  {
+   "nom": "parvis_ht_hotel_3440",
+   "strate": "hauteurs",
+   "x": 3440,
+   "x1": 3632,
+   "sol": 1280,
+   "haut": 704,
+   "travees": 1,
+   "etages": 2
+  },
+  {
+   "nom": "parvis_ht_hotel_3808",
+   "strate": "hauteurs",
+   "x": 3808,
+   "x1": 4000,
+   "sol": 1280,
+   "haut": 704,
+   "travees": 1,
+   "etages": 2
+  },
+  {
+   "nom": "parvis_ht_hotel_4096",
+   "strate": "hauteurs",
+   "x": 4096,
+   "x1": 4288,
+   "sol": 1280,
+   "haut": 704,
+   "travees": 1,
+   "etages": 2
+  }
+ ],
+ "lumieres": [
+  {
+   "x": 418,
+   "y": 2672,
+   "couleur": "#eda746",
+   "rayon": 190,
+   "intensite": 0.74,
+   "piece": "bf_toit_pilier",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 578,
+   "y": 2672,
+   "couleur": "#eda746",
+   "rayon": 190,
+   "intensite": 0.74,
+   "piece": "bf_toit_pilier",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 565,
+   "y": 2774,
+   "couleur": "#fab04a",
+   "rayon": 309,
+   "intensite": 0.84,
+   "piece": "bf_lanterne",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 693,
+   "y": 2803,
+   "couleur": "#b2914e",
+   "rayon": 48,
+   "intensite": 0.59,
+   "piece": "bf_travee_porte",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 685,
+   "y": 2837,
+   "couleur": "#facb6e",
+   "rayon": 80,
+   "intensite": 0.96,
+   "piece": "bf_travee_porte",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 626,
+   "y": 2416,
+   "couleur": "#eda746",
+   "rayon": 190,
+   "intensite": 0.74,
+   "piece": "bf_toit_pilier",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 786,
+   "y": 2416,
+   "couleur": "#eda746",
+   "rayon": 190,
+   "intensite": 0.74,
+   "piece": "bf_toit_pilier",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 1083,
+   "y": 2783,
+   "couleur": "#d09341",
+   "rayon": 69,
+   "intensite": 0.67,
+   "piece": "bf_travee_ruine",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 1253,
+   "y": 2803,
+   "couleur": "#b2914e",
+   "rayon": 48,
+   "intensite": 0.59,
+   "piece": "bf_travee_porte",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 1245,
+   "y": 2837,
+   "couleur": "#facb6e",
+   "rayon": 80,
+   "intensite": 0.96,
+   "piece": "bf_travee_porte",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 1093,
+   "y": 2675,
+   "couleur": "#b2914e",
+   "rayon": 48,
+   "intensite": 0.59,
+   "piece": "bf_travee_porte",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 1085,
+   "y": 2709,
+   "couleur": "#facb6e",
+   "rayon": 80,
+   "intensite": 0.96,
+   "piece": "bf_travee_porte",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 1253,
+   "y": 2675,
+   "couleur": "#b2914e",
+   "rayon": 48,
+   "intensite": 0.59,
+   "piece": "bf_travee_porte",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 1245,
+   "y": 2709,
+   "couleur": "#facb6e",
+   "rayon": 80,
+   "intensite": 0.96,
+   "piece": "bf_travee_porte",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 1026,
+   "y": 2544,
+   "couleur": "#eda746",
+   "rayon": 190,
+   "intensite": 0.74,
+   "piece": "bf_toit_pilier",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 1186,
+   "y": 2544,
+   "couleur": "#eda746",
+   "rayon": 190,
+   "intensite": 0.74,
+   "piece": "bf_toit_pilier",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 1346,
+   "y": 2544,
+   "couleur": "#eda746",
+   "rayon": 190,
+   "intensite": 0.74,
+   "piece": "bf_toit_pilier",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 1461,
+   "y": 2803,
+   "couleur": "#b2914e",
+   "rayon": 48,
+   "intensite": 0.59,
+   "piece": "bf_travee_porte",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 1453,
+   "y": 2837,
+   "couleur": "#facb6e",
+   "rayon": 80,
+   "intensite": 0.96,
+   "piece": "bf_travee_porte",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 1461,
+   "y": 2675,
+   "couleur": "#b2914e",
+   "rayon": 48,
+   "intensite": 0.59,
+   "piece": "bf_travee_porte",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 1453,
+   "y": 2709,
+   "couleur": "#facb6e",
+   "rayon": 80,
+   "intensite": 0.96,
+   "piece": "bf_travee_porte",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 1432,
+   "y": 2406,
+   "couleur": "#d29b4a",
+   "rayon": 137,
+   "intensite": 0.7,
+   "piece": "bf_sommet_vigie",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 1364,
+   "y": 2426,
+   "couleur": "#f3ac47",
+   "rayon": 220,
+   "intensite": 0.78,
+   "piece": "bf_sommet_vigie",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 1845,
+   "y": 2803,
+   "couleur": "#b2914e",
+   "rayon": 48,
+   "intensite": 0.59,
+   "piece": "bf_travee_porte",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 1837,
+   "y": 2837,
+   "couleur": "#facb6e",
+   "rayon": 80,
+   "intensite": 0.96,
+   "piece": "bf_travee_porte",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 2031,
+   "y": 2765,
+   "couleur": "#d7923d",
+   "rayon": 60,
+   "intensite": 0.7,
+   "piece": "bf_travee_tole",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 1835,
+   "y": 2655,
+   "couleur": "#d09341",
+   "rayon": 69,
+   "intensite": 0.67,
+   "piece": "bf_travee_ruine",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 1995,
+   "y": 2655,
+   "couleur": "#d09341",
+   "rayon": 69,
+   "intensite": 0.67,
+   "piece": "bf_travee_ruine",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 1778,
+   "y": 2544,
+   "couleur": "#eda746",
+   "rayon": 190,
+   "intensite": 0.74,
+   "piece": "bf_toit_pilier",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 1938,
+   "y": 2544,
+   "couleur": "#eda746",
+   "rayon": 190,
+   "intensite": 0.74,
+   "piece": "bf_toit_pilier",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 2098,
+   "y": 2544,
+   "couleur": "#eda746",
+   "rayon": 190,
+   "intensite": 0.74,
+   "piece": "bf_toit_pilier",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 1925,
+   "y": 2646,
+   "couleur": "#fab04a",
+   "rayon": 309,
+   "intensite": 0.84,
+   "piece": "bf_lanterne",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 2379,
+   "y": 2783,
+   "couleur": "#d09341",
+   "rayon": 69,
+   "intensite": 0.67,
+   "piece": "bf_travee_ruine",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 2549,
+   "y": 2803,
+   "couleur": "#b2914e",
+   "rayon": 48,
+   "intensite": 0.59,
+   "piece": "bf_travee_porte",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 2541,
+   "y": 2837,
+   "couleur": "#facb6e",
+   "rayon": 80,
+   "intensite": 0.96,
+   "piece": "bf_travee_porte",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 2379,
+   "y": 2655,
+   "couleur": "#d09341",
+   "rayon": 69,
+   "intensite": 0.67,
+   "piece": "bf_travee_ruine",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 2575,
+   "y": 2509,
+   "couleur": "#d7923d",
+   "rayon": 60,
+   "intensite": 0.7,
+   "piece": "bf_travee_tole",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 2322,
+   "y": 2416,
+   "couleur": "#eda746",
+   "rayon": 190,
+   "intensite": 0.74,
+   "piece": "bf_toit_pilier",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 2482,
+   "y": 2416,
+   "couleur": "#eda746",
+   "rayon": 190,
+   "intensite": 0.74,
+   "piece": "bf_toit_pilier",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 2642,
+   "y": 2416,
+   "couleur": "#eda746",
+   "rayon": 190,
+   "intensite": 0.74,
+   "piece": "bf_toit_pilier",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 2469,
+   "y": 2656,
+   "couleur": "#fab04a",
+   "rayon": 309,
+   "intensite": 0.84,
+   "piece": "bf_lanterne",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 2997,
+   "y": 2803,
+   "couleur": "#b2914e",
+   "rayon": 48,
+   "intensite": 0.59,
+   "piece": "bf_travee_porte",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 2989,
+   "y": 2837,
+   "couleur": "#facb6e",
+   "rayon": 80,
+   "intensite": 0.96,
+   "piece": "bf_travee_porte",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 2930,
+   "y": 2544,
+   "couleur": "#eda746",
+   "rayon": 190,
+   "intensite": 0.74,
+   "piece": "bf_toit_pilier",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 3090,
+   "y": 2544,
+   "couleur": "#eda746",
+   "rayon": 190,
+   "intensite": 0.74,
+   "piece": "bf_toit_pilier",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 3251,
+   "y": 2777,
+   "couleur": "#dfa34d",
+   "rayon": 202,
+   "intensite": 0.76,
+   "piece": "bf_travee_fenetre",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 3223,
+   "y": 2795,
+   "couleur": "#c98332",
+   "rayon": 48,
+   "intensite": 0.61,
+   "piece": "bf_travee_fenetre",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 3243,
+   "y": 2655,
+   "couleur": "#d09341",
+   "rayon": 69,
+   "intensite": 0.67,
+   "piece": "bf_travee_ruine",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 3224,
+   "y": 2534,
+   "couleur": "#d29b4a",
+   "rayon": 137,
+   "intensite": 0.7,
+   "piece": "bf_sommet_vigie",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 3156,
+   "y": 2554,
+   "couleur": "#f3ac47",
+   "rayon": 220,
+   "intensite": 0.78,
+   "piece": "bf_sommet_vigie",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 3333,
+   "y": 2784,
+   "couleur": "#fab04a",
+   "rayon": 309,
+   "intensite": 0.84,
+   "piece": "bf_lanterne",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 3667,
+   "y": 2777,
+   "couleur": "#dfa34d",
+   "rayon": 202,
+   "intensite": 0.76,
+   "piece": "bf_travee_fenetre",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 3639,
+   "y": 2795,
+   "couleur": "#c98332",
+   "rayon": 48,
+   "intensite": 0.61,
+   "piece": "bf_travee_fenetre",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 3667,
+   "y": 2649,
+   "couleur": "#dfa34d",
+   "rayon": 202,
+   "intensite": 0.76,
+   "piece": "bf_travee_fenetre",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 3639,
+   "y": 2667,
+   "couleur": "#c98332",
+   "rayon": 48,
+   "intensite": 0.61,
+   "piece": "bf_travee_fenetre",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 3695,
+   "y": 2509,
+   "couleur": "#d7923d",
+   "rayon": 60,
+   "intensite": 0.7,
+   "piece": "bf_travee_tole",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 3602,
+   "y": 2416,
+   "couleur": "#eda746",
+   "rayon": 190,
+   "intensite": 0.74,
+   "piece": "bf_toit_pilier",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 3762,
+   "y": 2416,
+   "couleur": "#eda746",
+   "rayon": 190,
+   "intensite": 0.74,
+   "piece": "bf_toit_pilier",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 3909,
+   "y": 2803,
+   "couleur": "#b2914e",
+   "rayon": 48,
+   "intensite": 0.59,
+   "piece": "bf_travee_porte",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 3901,
+   "y": 2837,
+   "couleur": "#facb6e",
+   "rayon": 80,
+   "intensite": 0.96,
+   "piece": "bf_travee_porte",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 3909,
+   "y": 2675,
+   "couleur": "#b2914e",
+   "rayon": 48,
+   "intensite": 0.59,
+   "piece": "bf_travee_porte",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 3901,
+   "y": 2709,
+   "couleur": "#facb6e",
+   "rayon": 80,
+   "intensite": 0.96,
+   "piece": "bf_travee_porte",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 3880,
+   "y": 2406,
+   "couleur": "#d29b4a",
+   "rayon": 137,
+   "intensite": 0.7,
+   "piece": "bf_sommet_vigie",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 3812,
+   "y": 2426,
+   "couleur": "#f3ac47",
+   "rayon": 220,
+   "intensite": 0.78,
+   "piece": "bf_sommet_vigie",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 3989,
+   "y": 2784,
+   "couleur": "#fab04a",
+   "rayon": 309,
+   "intensite": 0.84,
+   "piece": "bf_lanterne",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 4315,
+   "y": 2783,
+   "couleur": "#d09341",
+   "rayon": 69,
+   "intensite": 0.67,
+   "piece": "bf_travee_ruine",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 4511,
+   "y": 2765,
+   "couleur": "#d7923d",
+   "rayon": 60,
+   "intensite": 0.7,
+   "piece": "bf_travee_tole",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 4315,
+   "y": 2655,
+   "couleur": "#d09341",
+   "rayon": 69,
+   "intensite": 0.67,
+   "piece": "bf_travee_ruine",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 4351,
+   "y": 2509,
+   "couleur": "#d7923d",
+   "rayon": 60,
+   "intensite": 0.7,
+   "piece": "bf_travee_tole",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 4485,
+   "y": 2547,
+   "couleur": "#b2914e",
+   "rayon": 48,
+   "intensite": 0.59,
+   "piece": "bf_travee_porte",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 4477,
+   "y": 2581,
+   "couleur": "#facb6e",
+   "rayon": 80,
+   "intensite": 0.96,
+   "piece": "bf_travee_porte",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 4258,
+   "y": 2416,
+   "couleur": "#eda746",
+   "rayon": 190,
+   "intensite": 0.74,
+   "piece": "bf_toit_pilier",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 4418,
+   "y": 2416,
+   "couleur": "#eda746",
+   "rayon": 190,
+   "intensite": 0.74,
+   "piece": "bf_toit_pilier",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 4578,
+   "y": 2416,
+   "couleur": "#eda746",
+   "rayon": 190,
+   "intensite": 0.74,
+   "piece": "bf_toit_pilier",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 4405,
+   "y": 2780,
+   "couleur": "#fab04a",
+   "rayon": 309,
+   "intensite": 0.84,
+   "piece": "bf_lanterne",
+   "strate": "bas_fonds"
+  },
+  {
+   "x": 508,
+   "y": 1830,
+   "couleur": "#d5ab65",
+   "rayon": 360,
+   "intensite": 0.69,
+   "piece": "bo_etage_oriel",
+   "strate": "bourg"
+  },
+  {
+   "x": 516,
+   "y": 1724,
+   "couleur": "#794a1a",
+   "rayon": 205,
+   "intensite": 0.38,
+   "piece": "bo_pignon_poulie",
+   "strate": "bourg"
+  },
+  {
+   "x": 596,
+   "y": 1843,
+   "couleur": "#fac269",
+   "rayon": 256,
+   "intensite": 0.91,
+   "piece": "bo_lanterne_murale",
+   "strate": "bourg"
+  },
+  {
+   "x": 860,
+   "y": 2024,
+   "couleur": "#fdb04b",
+   "rayon": 339,
+   "intensite": 0.86,
+   "piece": "bo_rdc_forge",
+   "strate": "bourg"
+  },
+  {
+   "x": 884,
+   "y": 1724,
+   "couleur": "#794a1a",
+   "rayon": 205,
+   "intensite": 0.38,
+   "piece": "bo_pignon_poulie",
+   "strate": "bourg"
+  },
+  {
+   "x": 964,
+   "y": 1843,
+   "couleur": "#fac269",
+   "rayon": 256,
+   "intensite": 0.91,
+   "piece": "bo_lanterne_murale",
+   "strate": "bourg"
+  },
+  {
+   "x": 1372,
+   "y": 2012,
+   "couleur": "#f7bd6a",
+   "rayon": 360,
+   "intensite": 0.9,
+   "piece": "bo_rdc_echoppe",
+   "strate": "bourg"
+  },
+  {
+   "x": 1371,
+   "y": 1826,
+   "couleur": "#d9b06a",
+   "rayon": 360,
+   "intensite": 0.71,
+   "piece": "bo_etage_fenetre",
+   "strate": "bourg"
+  },
+  {
+   "x": 1531,
+   "y": 1645,
+   "couleur": "#e9b666",
+   "rayon": 110,
+   "intensite": 0.84,
+   "piece": "bo_etage_croix",
+   "strate": "bourg"
+  },
+  {
+   "x": 1372,
+   "y": 1568,
+   "couleur": "#d5aa65",
+   "rayon": 230,
+   "intensite": 0.69,
+   "piece": "bo_pignon",
+   "strate": "bourg"
+  },
+  {
+   "x": 1540,
+   "y": 1564,
+   "couleur": "#794a1a",
+   "rayon": 205,
+   "intensite": 0.38,
+   "piece": "bo_pignon_poulie",
+   "strate": "bourg"
+  },
+  {
+   "x": 1620,
+   "y": 1843,
+   "couleur": "#fac269",
+   "rayon": 256,
+   "intensite": 0.91,
+   "piece": "bo_lanterne_murale",
+   "strate": "bourg"
+  },
+  {
+   "x": 1724,
+   "y": 1830,
+   "couleur": "#d5ab65",
+   "rayon": 360,
+   "intensite": 0.69,
+   "piece": "bo_etage_oriel",
+   "strate": "bourg"
+  },
+  {
+   "x": 1724,
+   "y": 1670,
+   "couleur": "#d5ab65",
+   "rayon": 360,
+   "intensite": 0.69,
+   "piece": "bo_etage_oriel",
+   "strate": "bourg"
+  },
+  {
+   "x": 1724,
+   "y": 1568,
+   "couleur": "#d5aa65",
+   "rayon": 230,
+   "intensite": 0.69,
+   "piece": "bo_pignon",
+   "strate": "bourg"
+  },
+  {
+   "x": 1812,
+   "y": 1843,
+   "couleur": "#fac269",
+   "rayon": 256,
+   "intensite": 0.91,
+   "piece": "bo_lanterne_murale",
+   "strate": "bourg"
+  },
+  {
+   "x": 2092,
+   "y": 1728,
+   "couleur": "#d5aa65",
+   "rayon": 230,
+   "intensite": 0.69,
+   "piece": "bo_pignon",
+   "strate": "bourg"
+  },
+  {
+   "x": 1972,
+   "y": 1997,
+   "couleur": "#fac269",
+   "rayon": 256,
+   "intensite": 0.91,
+   "piece": "bo_lanterne_murale",
+   "strate": "bourg"
+  },
+  {
+   "x": 2444,
+   "y": 2012,
+   "couleur": "#f7bd6a",
+   "rayon": 360,
+   "intensite": 0.9,
+   "piece": "bo_rdc_echoppe",
+   "strate": "bourg"
+  },
+  {
+   "x": 2283,
+   "y": 1805,
+   "couleur": "#e9b666",
+   "rayon": 110,
+   "intensite": 0.84,
+   "piece": "bo_etage_croix",
+   "strate": "bourg"
+  },
+  {
+   "x": 2444,
+   "y": 1830,
+   "couleur": "#d5ab65",
+   "rayon": 360,
+   "intensite": 0.69,
+   "piece": "bo_etage_oriel",
+   "strate": "bourg"
+  },
+  {
+   "x": 2284,
+   "y": 1728,
+   "couleur": "#d5aa65",
+   "rayon": 230,
+   "intensite": 0.69,
+   "piece": "bo_pignon",
+   "strate": "bourg"
+  },
+  {
+   "x": 2444,
+   "y": 1728,
+   "couleur": "#d5aa65",
+   "rayon": 230,
+   "intensite": 0.69,
+   "piece": "bo_pignon",
+   "strate": "bourg"
+  },
+  {
+   "x": 2811,
+   "y": 1826,
+   "couleur": "#d9b06a",
+   "rayon": 360,
+   "intensite": 0.71,
+   "piece": "bo_etage_fenetre",
+   "strate": "bourg"
+  },
+  {
+   "x": 2811,
+   "y": 1666,
+   "couleur": "#d9b06a",
+   "rayon": 360,
+   "intensite": 0.71,
+   "piece": "bo_etage_fenetre",
+   "strate": "bourg"
+  },
+  {
+   "x": 2812,
+   "y": 1568,
+   "couleur": "#d5aa65",
+   "rayon": 230,
+   "intensite": 0.69,
+   "piece": "bo_pignon",
+   "strate": "bourg"
+  },
+  {
+   "x": 2900,
+   "y": 1843,
+   "couleur": "#fac269",
+   "rayon": 256,
+   "intensite": 0.91,
+   "piece": "bo_lanterne_murale",
+   "strate": "bourg"
+  },
+  {
+   "x": 3004,
+   "y": 2012,
+   "couleur": "#f7bd6a",
+   "rayon": 360,
+   "intensite": 0.9,
+   "piece": "bo_rdc_echoppe",
+   "strate": "bourg"
+  },
+  {
+   "x": 3003,
+   "y": 1826,
+   "couleur": "#d9b06a",
+   "rayon": 360,
+   "intensite": 0.71,
+   "piece": "bo_etage_fenetre",
+   "strate": "bourg"
+  },
+  {
+   "x": 3004,
+   "y": 1670,
+   "couleur": "#d5ab65",
+   "rayon": 360,
+   "intensite": 0.69,
+   "piece": "bo_etage_oriel",
+   "strate": "bourg"
+  },
+  {
+   "x": 3164,
+   "y": 1670,
+   "couleur": "#d5ab65",
+   "rayon": 360,
+   "intensite": 0.69,
+   "piece": "bo_etage_oriel",
+   "strate": "bourg"
+  },
+  {
+   "x": 3004,
+   "y": 1568,
+   "couleur": "#d5aa65",
+   "rayon": 230,
+   "intensite": 0.69,
+   "piece": "bo_pignon",
+   "strate": "bourg"
+  },
+  {
+   "x": 3164,
+   "y": 1568,
+   "couleur": "#d5aa65",
+   "rayon": 230,
+   "intensite": 0.69,
+   "piece": "bo_pignon",
+   "strate": "bourg"
+  },
+  {
+   "x": 2884,
+   "y": 1997,
+   "couleur": "#fac269",
+   "rayon": 256,
+   "intensite": 0.91,
+   "piece": "bo_lanterne_murale",
+   "strate": "bourg"
+  },
+  {
+   "x": 3484,
+   "y": 1728,
+   "couleur": "#d5aa65",
+   "rayon": 230,
+   "intensite": 0.69,
+   "piece": "bo_pignon",
+   "strate": "bourg"
+  },
+  {
+   "x": 3572,
+   "y": 1843,
+   "couleur": "#fac269",
+   "rayon": 256,
+   "intensite": 0.91,
+   "piece": "bo_lanterne_murale",
+   "strate": "bourg"
+  },
+  {
+   "x": 3996,
+   "y": 2012,
+   "couleur": "#f7bd6a",
+   "rayon": 360,
+   "intensite": 0.9,
+   "piece": "bo_rdc_echoppe",
+   "strate": "bourg"
+  },
+  {
+   "x": 3996,
+   "y": 1888,
+   "couleur": "#d5aa65",
+   "rayon": 230,
+   "intensite": 0.69,
+   "piece": "bo_pignon",
+   "strate": "bourg"
+  },
+  {
+   "x": 4188,
+   "y": 2012,
+   "couleur": "#f7bd6a",
+   "rayon": 360,
+   "intensite": 0.9,
+   "piece": "bo_rdc_echoppe",
+   "strate": "bourg"
+  },
+  {
+   "x": 4187,
+   "y": 1826,
+   "couleur": "#d9b06a",
+   "rayon": 360,
+   "intensite": 0.71,
+   "piece": "bo_etage_fenetre",
+   "strate": "bourg"
+  },
+  {
+   "x": 4187,
+   "y": 1666,
+   "couleur": "#d9b06a",
+   "rayon": 360,
+   "intensite": 0.71,
+   "piece": "bo_etage_fenetre",
+   "strate": "bourg"
+  },
+  {
+   "x": 4188,
+   "y": 1568,
+   "couleur": "#d5aa65",
+   "rayon": 230,
+   "intensite": 0.69,
+   "piece": "bo_pignon",
+   "strate": "bourg"
+  },
+  {
+   "x": 4276,
+   "y": 1843,
+   "couleur": "#fac269",
+   "rayon": 256,
+   "intensite": 0.91,
+   "piece": "bo_lanterne_murale",
+   "strate": "bourg"
+  },
+  {
+   "x": 4604,
+   "y": 1728,
+   "couleur": "#d5aa65",
+   "rayon": 230,
+   "intensite": 0.69,
+   "piece": "bo_pignon",
+   "strate": "bourg"
+  },
+  {
+   "x": 367,
+   "y": 2027,
+   "couleur": "#8d672f",
+   "rayon": 165,
+   "intensite": 0.36,
+   "piece": "st_herse",
+   "strate": "structures"
+  },
+  {
+   "x": 211,
+   "y": 2027,
+   "couleur": "#8d672f",
+   "rayon": 165,
+   "intensite": 0.36,
+   "piece": "st_herse",
+   "strate": "structures"
+  },
+  {
+   "x": 4753,
+   "y": 2027,
+   "couleur": "#8d672f",
+   "rayon": 165,
+   "intensite": 0.36,
+   "piece": "st_herse",
+   "strate": "structures"
+  },
+  {
+   "x": 4909,
+   "y": 2027,
+   "couleur": "#8d672f",
+   "rayon": 165,
+   "intensite": 0.36,
+   "piece": "st_herse",
+   "strate": "structures"
+  },
+  {
+   "x": 1072,
+   "y": 1456,
+   "couleur": "#695f46",
+   "rayon": 318,
+   "intensite": 0.35,
+   "piece": "st_ascenseur",
+   "strate": "structures"
+  },
+  {
+   "x": 1026,
+   "y": 1459,
+   "couleur": "#fae09b",
+   "rayon": 80,
+   "intensite": 1,
+   "piece": "st_ascenseur",
+   "strate": "structures"
+  },
+  {
+   "x": 1117,
+   "y": 1459,
+   "couleur": "#fae19c",
+   "rayon": 80,
+   "intensite": 1,
+   "piece": "st_ascenseur",
+   "strate": "structures"
+  },
+  {
+   "x": 1072,
+   "y": 1485,
+   "couleur": "#3c3524",
+   "rayon": 155,
+   "intensite": 0.24,
+   "piece": "st_ascenseur",
+   "strate": "structures"
+  },
+  {
+   "x": 3696,
+   "y": 1712,
+   "couleur": "#695f46",
+   "rayon": 318,
+   "intensite": 0.35,
+   "piece": "st_ascenseur",
+   "strate": "structures"
+  },
+  {
+   "x": 3650,
+   "y": 1715,
+   "couleur": "#fae09b",
+   "rayon": 80,
+   "intensite": 1,
+   "piece": "st_ascenseur",
+   "strate": "structures"
+  },
+  {
+   "x": 3741,
+   "y": 1715,
+   "couleur": "#fae19c",
+   "rayon": 80,
+   "intensite": 1,
+   "piece": "st_ascenseur",
+   "strate": "structures"
+  },
+  {
+   "x": 3696,
+   "y": 1741,
+   "couleur": "#3c3524",
+   "rayon": 155,
+   "intensite": 0.24,
+   "piece": "st_ascenseur",
+   "strate": "structures"
+  },
+  {
+   "x": 752,
+   "y": 597,
+   "couleur": "#ad9fa2",
+   "rayon": 360,
+   "intensite": 0.69,
+   "piece": "ht_etage_lancette",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 751,
+   "y": 402,
+   "couleur": "#e4bf8a",
+   "rayon": 183,
+   "intensite": 0.88,
+   "piece": "ht_gable",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 844,
+   "y": 1092,
+   "couleur": "#f9dc98",
+   "rayon": 320,
+   "intensite": 1,
+   "piece": "ht_lanterne",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 1279,
+   "y": 1027,
+   "couleur": "#d7978f",
+   "rayon": 192,
+   "intensite": 0.75,
+   "piece": "ht_rdc_fenetre",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 1280,
+   "y": 1104,
+   "couleur": "#a59899",
+   "rayon": 360,
+   "intensite": 0.63,
+   "piece": "ht_rdc_fenetre",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 1279,
+   "y": 808,
+   "couleur": "#e1bf7c",
+   "rayon": 360,
+   "intensite": 0.79,
+   "piece": "ht_etage_balcon",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 1270,
+   "y": 887,
+   "couleur": "#c68d40",
+   "rayon": 78,
+   "intensite": 0.6,
+   "piece": "ht_etage_balcon",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 1289,
+   "y": 887,
+   "couleur": "#cc9142",
+   "rayon": 73,
+   "intensite": 0.62,
+   "piece": "ht_etage_balcon",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 1440,
+   "y": 853,
+   "couleur": "#ad9fa2",
+   "rayon": 360,
+   "intensite": 0.69,
+   "piece": "ht_etage_lancette",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 1279,
+   "y": 658,
+   "couleur": "#e4bf8a",
+   "rayon": 183,
+   "intensite": 0.88,
+   "piece": "ht_gable",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 1439,
+   "y": 658,
+   "couleur": "#e4bf8a",
+   "rayon": 183,
+   "intensite": 0.88,
+   "piece": "ht_gable",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 1156,
+   "y": 1092,
+   "couleur": "#f9dc98",
+   "rayon": 320,
+   "intensite": 1,
+   "piece": "ht_lanterne",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 1532,
+   "y": 1092,
+   "couleur": "#f9dc98",
+   "rayon": 320,
+   "intensite": 1,
+   "piece": "ht_lanterne",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 1696,
+   "y": 853,
+   "couleur": "#ad9fa2",
+   "rayon": 360,
+   "intensite": 0.69,
+   "piece": "ht_etage_lancette",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 1695,
+   "y": 658,
+   "couleur": "#e4bf8a",
+   "rayon": 183,
+   "intensite": 0.88,
+   "piece": "ht_gable",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 1935,
+   "y": 1027,
+   "couleur": "#d7978f",
+   "rayon": 192,
+   "intensite": 0.75,
+   "piece": "ht_rdc_fenetre",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 1936,
+   "y": 1104,
+   "couleur": "#a59899",
+   "rayon": 360,
+   "intensite": 0.63,
+   "piece": "ht_rdc_fenetre",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 1936,
+   "y": 853,
+   "couleur": "#ad9fa2",
+   "rayon": 360,
+   "intensite": 0.69,
+   "piece": "ht_etage_lancette",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 1935,
+   "y": 286,
+   "couleur": "#fae49e",
+   "rayon": 360,
+   "intensite": 1,
+   "piece": "ht_sommet_fleche",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 1935,
+   "y": 621,
+   "couleur": "#9c93a1",
+   "rayon": 360,
+   "intensite": 0.61,
+   "piece": "ht_sommet_fleche",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 1812,
+   "y": 1092,
+   "couleur": "#f9dc98",
+   "rayon": 320,
+   "intensite": 1,
+   "piece": "ht_lanterne",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 2399,
+   "y": 823,
+   "couleur": "#baa49d",
+   "rayon": 360,
+   "intensite": 0.76,
+   "piece": "ht_rosace",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 2287,
+   "y": 949,
+   "couleur": "#c8818a",
+   "rayon": 86,
+   "intensite": 0.64,
+   "piece": "ht_rosace",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 2307,
+   "y": 949,
+   "couleur": "#8194c2",
+   "rayon": 86,
+   "intensite": 0.66,
+   "piece": "ht_rosace",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 2327,
+   "y": 949,
+   "couleur": "#c8818a",
+   "rayon": 86,
+   "intensite": 0.64,
+   "piece": "ht_rosace",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 2347,
+   "y": 949,
+   "couleur": "#8194c2",
+   "rayon": 86,
+   "intensite": 0.66,
+   "piece": "ht_rosace",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 2367,
+   "y": 949,
+   "couleur": "#c8818a",
+   "rayon": 86,
+   "intensite": 0.64,
+   "piece": "ht_rosace",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 2387,
+   "y": 949,
+   "couleur": "#8194c2",
+   "rayon": 86,
+   "intensite": 0.66,
+   "piece": "ht_rosace",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 2407,
+   "y": 949,
+   "couleur": "#c8818a",
+   "rayon": 86,
+   "intensite": 0.64,
+   "piece": "ht_rosace",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 2427,
+   "y": 949,
+   "couleur": "#8194c2",
+   "rayon": 86,
+   "intensite": 0.66,
+   "piece": "ht_rosace",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 2447,
+   "y": 949,
+   "couleur": "#c8818a",
+   "rayon": 86,
+   "intensite": 0.64,
+   "piece": "ht_rosace",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 2467,
+   "y": 949,
+   "couleur": "#8194c2",
+   "rayon": 86,
+   "intensite": 0.66,
+   "piece": "ht_rosace",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 2487,
+   "y": 949,
+   "couleur": "#c8818a",
+   "rayon": 86,
+   "intensite": 0.64,
+   "piece": "ht_rosace",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 2507,
+   "y": 949,
+   "couleur": "#8194c2",
+   "rayon": 86,
+   "intensite": 0.66,
+   "piece": "ht_rosace",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 2319,
+   "y": 658,
+   "couleur": "#e4bf8a",
+   "rayon": 183,
+   "intensite": 0.88,
+   "piece": "ht_gable",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 2479,
+   "y": 658,
+   "couleur": "#e4bf8a",
+   "rayon": 183,
+   "intensite": 0.88,
+   "piece": "ht_gable",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 2863,
+   "y": 1027,
+   "couleur": "#d7978f",
+   "rayon": 192,
+   "intensite": 0.75,
+   "piece": "ht_rdc_fenetre",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 2864,
+   "y": 1104,
+   "couleur": "#a59899",
+   "rayon": 360,
+   "intensite": 0.63,
+   "piece": "ht_rdc_fenetre",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 2864,
+   "y": 853,
+   "couleur": "#ad9fa2",
+   "rayon": 360,
+   "intensite": 0.69,
+   "piece": "ht_etage_lancette",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 2863,
+   "y": 286,
+   "couleur": "#fae49e",
+   "rayon": 360,
+   "intensite": 1,
+   "piece": "ht_sommet_fleche",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 2863,
+   "y": 621,
+   "couleur": "#9c93a1",
+   "rayon": 360,
+   "intensite": 0.61,
+   "piece": "ht_sommet_fleche",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 2956,
+   "y": 1092,
+   "couleur": "#f9dc98",
+   "rayon": 320,
+   "intensite": 1,
+   "piece": "ht_lanterne",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 3248,
+   "y": 1073,
+   "couleur": "#807355",
+   "rayon": 213,
+   "intensite": 0.35,
+   "piece": "ht_rdc_arcade",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 3247,
+   "y": 1148,
+   "couleur": "#fadd9e",
+   "rayon": 271,
+   "intensite": 1,
+   "piece": "ht_rdc_arcade",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 3088,
+   "y": 853,
+   "couleur": "#ad9fa2",
+   "rayon": 360,
+   "intensite": 0.69,
+   "piece": "ht_etage_lancette",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 3247,
+   "y": 808,
+   "couleur": "#e1bf7c",
+   "rayon": 360,
+   "intensite": 0.79,
+   "piece": "ht_etage_balcon",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 3238,
+   "y": 887,
+   "couleur": "#c68d40",
+   "rayon": 78,
+   "intensite": 0.6,
+   "piece": "ht_etage_balcon",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 3257,
+   "y": 887,
+   "couleur": "#cc9142",
+   "rayon": 73,
+   "intensite": 0.62,
+   "piece": "ht_etage_balcon",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 3087,
+   "y": 658,
+   "couleur": "#e4bf8a",
+   "rayon": 183,
+   "intensite": 0.88,
+   "piece": "ht_gable",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 3247,
+   "y": 658,
+   "couleur": "#e4bf8a",
+   "rayon": 183,
+   "intensite": 0.88,
+   "piece": "ht_gable",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 2964,
+   "y": 1092,
+   "couleur": "#f9dc98",
+   "rayon": 320,
+   "intensite": 1,
+   "piece": "ht_lanterne",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 3340,
+   "y": 1092,
+   "couleur": "#f9dc98",
+   "rayon": 320,
+   "intensite": 1,
+   "piece": "ht_lanterne",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 3536,
+   "y": 1073,
+   "couleur": "#807355",
+   "rayon": 213,
+   "intensite": 0.35,
+   "piece": "ht_rdc_arcade",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 3535,
+   "y": 1148,
+   "couleur": "#fadd9e",
+   "rayon": 271,
+   "intensite": 1,
+   "piece": "ht_rdc_arcade",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 3535,
+   "y": 763,
+   "couleur": "#d7978f",
+   "rayon": 222,
+   "intensite": 0.74,
+   "piece": "ht_etage_vitrail",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 3536,
+   "y": 866,
+   "couleur": "#a89a9d",
+   "rayon": 360,
+   "intensite": 0.65,
+   "piece": "ht_etage_vitrail",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 3535,
+   "y": 658,
+   "couleur": "#e4bf8a",
+   "rayon": 183,
+   "intensite": 0.88,
+   "piece": "ht_gable",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 3903,
+   "y": 1027,
+   "couleur": "#d7978f",
+   "rayon": 192,
+   "intensite": 0.75,
+   "piece": "ht_rdc_fenetre",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 3904,
+   "y": 1104,
+   "couleur": "#a59899",
+   "rayon": 360,
+   "intensite": 0.63,
+   "piece": "ht_rdc_fenetre",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 3903,
+   "y": 763,
+   "couleur": "#d7978f",
+   "rayon": 222,
+   "intensite": 0.74,
+   "piece": "ht_etage_vitrail",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 3904,
+   "y": 866,
+   "couleur": "#a89a9d",
+   "rayon": 360,
+   "intensite": 0.65,
+   "piece": "ht_etage_vitrail",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 3903,
+   "y": 658,
+   "couleur": "#e4bf8a",
+   "rayon": 183,
+   "intensite": 0.88,
+   "piece": "ht_gable",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 3996,
+   "y": 1092,
+   "couleur": "#f9dc98",
+   "rayon": 320,
+   "intensite": 1,
+   "piece": "ht_lanterne",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 4192,
+   "y": 1073,
+   "couleur": "#807355",
+   "rayon": 213,
+   "intensite": 0.35,
+   "piece": "ht_rdc_arcade",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 4191,
+   "y": 1148,
+   "couleur": "#fadd9e",
+   "rayon": 271,
+   "intensite": 1,
+   "piece": "ht_rdc_arcade",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 4191,
+   "y": 808,
+   "couleur": "#e1bf7c",
+   "rayon": 360,
+   "intensite": 0.79,
+   "piece": "ht_etage_balcon",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 4182,
+   "y": 887,
+   "couleur": "#c68d40",
+   "rayon": 78,
+   "intensite": 0.6,
+   "piece": "ht_etage_balcon",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 4201,
+   "y": 887,
+   "couleur": "#cc9142",
+   "rayon": 73,
+   "intensite": 0.62,
+   "piece": "ht_etage_balcon",
+   "strate": "hauteurs"
+  },
+  {
+   "x": 4191,
+   "y": 658,
+   "couleur": "#e4bf8a",
+   "rayon": 183,
+   "intensite": 0.88,
+   "piece": "ht_gable",
+   "strate": "hauteurs"
+  }
+ ]
+}
